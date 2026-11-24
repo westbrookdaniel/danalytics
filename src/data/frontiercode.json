@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-17",
+ "generatedAt": "2026-11-24",
  "sources": {
   "pricing": {
    "name": "Real API Pricing",
    "url": "https://github.com/Fei2411/real-api-pricing",
-   "snapshot": "2026-11-10"
+   "snapshot": "2026-11-21"
   },
   "reference": {
    "name": "mypriors FrontierCode 2.0",
@@ -35,18 +35,18 @@
   }
  },
  "fx": {
-  "date": "2026-11-17",
+  "date": "2026-11-23",
   "source": "ECB reference rates via Frankfurter",
   "rates": {
    "USD": 1,
-   "AUD": 1.4848,
-   "CAD": 1.4291,
-   "CNY": 6.6661,
-   "EUR": 0.91,
-   "GBP": 0.75808,
-   "INR": 93.48,
-   "JPY": 159.3,
-   "NZD": 1.8186
+   "AUD": 1.5113,
+   "CAD": 1.4362,
+   "CNY": 6.6647,
+   "EUR": 0.91416,
+   "GBP": 0.76491,
+   "INR": 92.92,
+   "JPY": 159.07,
+   "NZD": 1.8355
   }
  },
  "benchmarks": [
@@ -59,7 +59,7 @@
    "source": {
     "name": "Artificial Analysis Intelligence Index v5",
     "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-    "fetched": "2026-11-17"
+    "fetched": "2026-11-24"
    },
    "results": {
     "claude-opus-5.5": [
@@ -623,7 +623,7 @@
      {
       "effort": "high",
       "score": 60.03,
-      "apiCost": 5.484780948230178,
+      "apiCost": 7.755545745286556,
       "outputTokens": 122768,
       "harness": null,
       "source": "Artificial Analysis",
@@ -632,7 +632,7 @@
      {
       "effort": "low",
       "score": 54.22,
-      "apiCost": 5.221404723668021,
+      "apiCost": 7.186577262951972,
       "outputTokens": 86165,
       "harness": null,
       "source": "Artificial Analysis",
@@ -641,7 +641,7 @@
      {
       "effort": "medium",
       "score": 58.26,
-      "apiCost": 4.677653677420589,
+      "apiCost": 6.585776867225546,
       "outputTokens": 103012,
       "harness": null,
       "source": "Artificial Analysis",
@@ -690,7 +690,7 @@
      {
       "effort": "high",
       "score": 50.41,
-      "apiCost": 4.973304355775267,
+      "apiCost": 9.946608711550533,
       "outputTokens": 116368,
       "harness": null,
       "source": "Artificial Analysis",
@@ -699,8 +699,46 @@
      {
       "effort": "medium",
       "score": 47.6,
-      "apiCost": 4.314621569087732,
+      "apiCost": 8.629243138175465,
       "outputTokens": 100407,
+      "harness": null,
+      "source": "Artificial Analysis",
+      "estimated": false
+     }
+    ],
+    "gemini-4-neon": [
+     {
+      "effort": "xhigh",
+      "score": 61.4,
+      "apiCost": 6.444838101104699,
+      "outputTokens": 141631,
+      "harness": null,
+      "source": "Artificial Analysis",
+      "estimated": false
+     },
+     {
+      "effort": "low",
+      "score": 44.08,
+      "apiCost": 0.7452280945089245,
+      "outputTokens": 21726,
+      "harness": null,
+      "source": "Artificial Analysis",
+      "estimated": false
+     },
+     {
+      "effort": "medium",
+      "score": 54.86,
+      "apiCost": 1.9045555241044152,
+      "outputTokens": 50000,
+      "harness": null,
+      "source": "Artificial Analysis",
+      "estimated": false
+     },
+     {
+      "effort": "high",
+      "score": 59.62,
+      "apiCost": 3.7427499092845027,
+      "outputTokens": 90188,
       "harness": null,
       "source": "Artificial Analysis",
       "estimated": false
@@ -848,6 +886,17 @@
       "estimated": false
      }
     ],
+    "qwen4-max": [
+     {
+      "effort": "na",
+      "score": 42.89,
+      "apiCost": 3.2681327300897323,
+      "outputTokens": 104940,
+      "harness": null,
+      "source": "Artificial Analysis",
+      "estimated": false
+     }
+    ],
     "mimo-v2.6-pro": [
      {
       "effort": "na",
@@ -873,9 +922,19 @@
    },
    "apiPrices": {
     "gemini-4-argon": {
-     "usdPerMtok": 0.425,
+     "usdPerMtok": 0.85,
      "basis": "list",
-     "note": "Artificial Analysis list price $0.1 / $2 / $10, low-cache mix"
+     "note": "Artificial Analysis list price $0.2 / $4 / $20"
+    },
+    "gemini-4-carbon": {
+     "usdPerMtok": 0.85,
+     "basis": "list",
+     "note": "Artificial Analysis list price $0.2 / $4 / $20"
+    },
+    "claude-haiku-5.5": {
+     "usdPerMtok": 0.015325000000000002,
+     "basis": "list",
+     "note": "Artificial Analysis list price $0.01 / $0.1 / $0.5"
     }
    }
   },
@@ -1466,6 +1525,40 @@
       "source": "Cognition"
      }
     ],
+    "gemini-4-neon": [
+     {
+      "effort": "low",
+      "score": 27.41,
+      "apiCost": 0.959,
+      "outputTokens": 21049,
+      "harness": "antigravity-cli",
+      "source": "Cognition"
+     },
+     {
+      "effort": "medium",
+      "score": 38.16,
+      "apiCost": 2.174,
+      "outputTokens": 45888,
+      "harness": "antigravity-cli",
+      "source": "Cognition"
+     },
+     {
+      "effort": "high",
+      "score": 46.24,
+      "apiCost": 4.382,
+      "outputTokens": 85592,
+      "harness": "antigravity-cli",
+      "source": "Cognition"
+     },
+     {
+      "effort": "xhigh",
+      "score": 44.83,
+      "apiCost": 7.666,
+      "outputTokens": 127992,
+      "harness": "antigravity-cli",
+      "source": "Cognition"
+     }
+    ],
     "grok-4.7": [
      {
       "effort": "low",
@@ -1876,6 +1969,16 @@
       "source": "Artificial Analysis"
      }
     ],
+    "qwen4-max": [
+     {
+      "effort": "na",
+      "score": 26.45,
+      "apiCost": 2.2397571540796593,
+      "outputTokens": null,
+      "harness": "Artificial Analysis",
+      "source": "Artificial Analysis"
+     }
+    ],
     "mimo-v2.6-pro": [
      {
       "effort": "na",
@@ -1938,8 +2041,8 @@
    "openWeights": false,
    "api": {
     "usdPerMtok": 0.644,
-    "basis": "list",
-    "note": "List price $0.2 / $8 / $40 via Artificial Analysis"
+    "basis": "metered",
+    "note": "Claude Fable 5.2 API metered API"
    }
   },
   {
@@ -2064,8 +2167,8 @@
    "openWeights": false,
    "api": {
     "usdPerMtok": 0.788,
-    "basis": "list",
-    "note": "List price $0.4 / $8 / $40 via Artificial Analysis"
+    "basis": "metered",
+    "note": "GPT-6.2 Astra API metered API"
    }
   },
   {
@@ -2078,8 +2181,8 @@
    "openWeights": false,
    "api": {
     "usdPerMtok": 0.197,
-    "basis": "list",
-    "note": "List price $0.1 / $2 / $10 via Artificial Analysis"
+    "basis": "metered",
+    "note": "GPT-6.2 Sol API metered API"
    }
   },
   {
@@ -2092,8 +2195,8 @@
    "openWeights": false,
    "api": {
     "usdPerMtok": 0.425,
-    "basis": "list",
-    "note": "Launch list price $0.10 / $2 / $10, low-cache mix"
+    "basis": "metered",
+    "note": "Gemini 4 Argon API (导入价至 11/30) metered API"
    }
   },
   {
@@ -2106,8 +2209,8 @@
    "openWeights": false,
    "api": {
     "usdPerMtok": 0.425,
-    "basis": "list",
-    "note": "List price $0.1 / $2 / $10 via Artificial Analysis"
+    "basis": "metered",
+    "note": "Gemini 4 Carbon API (导入价至 11/30) metered API"
    }
   },
   {
@@ -2120,8 +2223,22 @@
    "openWeights": false,
    "api": {
     "usdPerMtok": 0.31875,
-    "basis": "list",
-    "note": "List price $0.075 / $1.5 / $7.5 via Artificial Analysis"
+    "basis": "metered",
+    "note": "Gemini 4 Hydrogen API metered API"
+   }
+  },
+  {
+   "id": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "short": "Gemini 4 Neon",
+   "lab": "Google",
+   "pricingId": "gemini-4-neon",
+   "superseded": false,
+   "openWeights": false,
+   "api": {
+    "usdPerMtok": 0.6375,
+    "basis": "metered",
+    "note": "Gemini 4 Neon API metered API"
    }
   },
   {
@@ -2295,6 +2412,20 @@
    }
   },
   {
+   "id": "qwen4-max",
+   "name": "Qwen4 Max",
+   "short": "Qwen4 Max",
+   "lab": "Other",
+   "pricingId": "qwen4-max",
+   "superseded": false,
+   "openWeights": false,
+   "api": {
+    "usdPerMtok": 0.13275,
+    "basis": "list",
+    "note": "List price $0.075 / $1.5 / $4.5 via Artificial Analysis"
+   }
+  },
+  {
    "id": "mimo-v2.6-pro",
    "name": "MiMo V2.6 Pro",
    "short": "MiMo V2.6 Pro",
@@ -2324,15 +2455,13 @@
   }
  ],
  "codexResets": {
-  "fetched": "2026-11-17",
+  "fetched": "2026-11-24",
   "url": "https://resetbeacon.com/?filter=all",
   "windowDays": 90,
   "providers": [
    "OpenAI"
   ],
   "dates": [
-   "2026-08-23",
-   "2026-08-25",
    "2026-08-27",
    "2026-08-29",
    "2026-08-30",
@@ -2349,10 +2478,49 @@
    "2026-10-24",
    "2026-10-27"
   ],
-  "avgGapDays": 4.0625,
-  "multiplier": 1.7230769230769232
+  "avgGapDays": 4.357142857142857,
+  "multiplier": 1.6065573770491806
  },
  "plans": [
+  {
+   "id": "aliyun_token_lite_cn",
+   "name": "Alibaba Cloud Token Plan Lite (China)",
+   "provider": "Alibaba",
+   "kind": "lab",
+   "scenario": null,
+   "group": "aliyun_token_lite_cn",
+   "fee": 5.85,
+   "localPrice": "¥39",
+   "offers": [
+    {
+     "modelId": "qwen4-max",
+     "usdPerMtok": 0.025899881008695648,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-16",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "qwen3.8-max",
+     "usdPerMtok": 0.0566090246347826,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "glm-5.3",
+     "usdPerMtok": 0.06674313834782608,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    }
+   ]
+  },
   {
    "id": "mimo_token_lite_day",
    "name": "MiMo Token Lite",
@@ -2432,7 +2600,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for Grok 4.7 (≤200K tokens) at $0.5 / $2 / $6"
     },
     {
@@ -2441,17 +2609,17 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for GLM-5.3-Flash at $0.03 / $0.15 / $0.5"
     },
     {
      "modelId": "glm-5.3",
-     "usdPerMtok": 0.2061333333333333,
+     "usdPerMtok": 0.01546,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
-     "source": "https://opencode.ai/docs/go/: $15/month for GLM-5.3 at $0.26 / $1.4 / $4.4"
+     "dataDate": "2026-11-24",
+     "source": "https://opencode.ai/docs/go/: $200/month for GLM-5.3 at $0.26 / $1.4 / $4.4"
     },
     {
      "modelId": "gpt-6-luna",
@@ -2459,7 +2627,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for GPT 6 Luna (≤272K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
@@ -2468,7 +2636,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for Claude Haiku 5.5 (≤100K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
@@ -2477,7 +2645,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $30/month for Gemini 4 Argon (50% off through 2026-11-30) at $0.1 / $2 / $10"
     },
     {
@@ -2486,7 +2654,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for Kimi K3.1 Pro at $0.2 / $2 / $10"
     },
     {
@@ -2495,7 +2663,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for Kimi K3 at $0.3 / $3 / $15"
     },
     {
@@ -2504,7 +2672,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for MiMo-V2.6-Pro at $0.003625 / $0.435 / $0.87"
     },
     {
@@ -2513,7 +2681,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $20/month for MiniMax M3.1 Flash at $0.015 / $0.15 / $0.6"
     },
     {
@@ -2522,8 +2690,17 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $15/month for Qwen3.8 Max at $0.25 / $2 / $6"
+    },
+    {
+     "modelId": "qwen4-max",
+     "usdPerMtok": 0.08850000000000001,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "high",
+     "dataDate": "2026-11-24",
+     "source": "https://opencode.ai/docs/go/: $15/month for Qwen4 Max at $0.075 / $1.5 / $4.5"
     },
     {
      "modelId": "deepseek-v4.1-flash-1017",
@@ -2531,8 +2708,47 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $100/month for DeepSeek V4.1 Flash (Peak; OpenCode lists the current snapshot, 1017) at $0.006 / $0.3 / $1.2"
+    }
+   ]
+  },
+  {
+   "id": "aliyun_token_essential_cn",
+   "name": "Alibaba Cloud Token Plan Essential (China)",
+   "provider": "Alibaba",
+   "kind": "lab",
+   "scenario": null,
+   "group": "aliyun_token_essential_cn",
+   "fee": 11.85,
+   "localPrice": "¥79",
+   "offers": [
+    {
+     "modelId": "qwen4-max",
+     "usdPerMtok": 0.02331213983690987,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-16",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "qwen3.8-max",
+     "usdPerMtok": 0.05096398667381974,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "glm-5.3",
+     "usdPerMtok": 0.060051789309012865,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
     }
    ]
   },
@@ -2797,6 +3013,15 @@
      "confidence": "low",
      "dataDate": "2026-10-16",
      "source": "X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json"
+    },
+    {
+     "modelId": "gemini-4-neon",
+     "usdPerMtok": 0.037294776,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-20",
+     "source": "维护者本机 Antigravity，新 Google AI Pro（与 Ultra 5x、已采用 Argon 行分开）：2026-11-20 7:51 AM PT 各表 100%，6:40 PM PT Gemini 周剩余 63%（37pp，刷新约 2026-11-27 7:40 AM PT）；Neon 277 次，7:51:44 AM–6:40:38 PM PT（入 6,657,933 / 出 287,026 / 缓存读 49,013,359 / 缓存写 0，raw 55,958,318，命中 88.04%）；High 234 次 raw 35,353,418，XHigh 43 次 raw 20,604,900；issue #248；local-samples-round2-2026-11-20.json"
     }
    ]
   },
@@ -2960,18 +3185,57 @@
    ]
   },
   {
+   "id": "aliyun_token_standard_cn",
+   "name": "Alibaba Cloud Token Plan Standard (China)",
+   "provider": "Alibaba",
+   "kind": "lab",
+   "scenario": null,
+   "group": "aliyun_token_standard_cn",
+   "fee": 20.86,
+   "localPrice": "¥139",
+   "offers": [
+    {
+     "modelId": "qwen4-max",
+     "usdPerMtok": 0.023070053433447094,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-16",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "qwen3.8-max",
+     "usdPerMtok": 0.05044830202047781,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "glm-5.3",
+     "usdPerMtok": 0.05943382279180886,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    }
+   ]
+  },
+  {
    "id": "kimi_pro_cn",
    "name": "Kimi Pro (China)",
    "provider": "Moonshot",
    "kind": "lab",
    "scenario": null,
    "group": "kimi_pro_cn",
-   "fee": 29.85,
+   "fee": 29.86,
    "localPrice": "¥199",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.03067831453846154,
+     "usdPerMtok": 0.03068859203076923,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3017,7 +3281,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for Grok 4.7 (≤200K tokens) at $0.5 / $2 / $6"
     },
     {
@@ -3026,17 +3290,17 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $180/month for GLM-5.3-Flash at $0.03 / $0.15 / $0.5"
     },
     {
      "modelId": "glm-5.3",
-     "usdPerMtok": 0.10306666666666665,
+     "usdPerMtok": 0.03092,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
-     "source": "https://opencode.ai/docs/go/: $120/month for GLM-5.3 at $0.26 / $1.4 / $4.4"
+     "dataDate": "2026-11-24",
+     "source": "https://opencode.ai/docs/go/: $400/month for GLM-5.3 at $0.26 / $1.4 / $4.4"
     },
     {
      "modelId": "gpt-6-luna",
@@ -3044,7 +3308,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for GPT 6 Luna (≤272K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
@@ -3053,7 +3317,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for Claude Haiku 5.5 (≤100K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
@@ -3062,7 +3326,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $120/month for Gemini 4 Argon (50% off through 2026-11-30) at $0.1 / $2 / $10"
     },
     {
@@ -3071,7 +3335,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for Kimi K3.1 Pro at $0.2 / $2 / $10"
     },
     {
@@ -3080,7 +3344,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for Kimi K3 at $0.3 / $3 / $15"
     },
     {
@@ -3089,7 +3353,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for MiMo-V2.6-Pro at $0.003625 / $0.435 / $0.87"
     },
     {
@@ -3098,7 +3362,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $80/month for MiniMax M3.1 Flash at $0.015 / $0.15 / $0.6"
     },
     {
@@ -3107,8 +3371,17 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $60/month for Qwen3.8 Max at $0.25 / $2 / $6"
+    },
+    {
+     "modelId": "qwen4-max",
+     "usdPerMtok": 0.08850000000000001,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "high",
+     "dataDate": "2026-11-24",
+     "source": "https://opencode.ai/docs/go/: $60/month for Qwen4 Max at $0.075 / $1.5 / $4.5"
     },
     {
      "modelId": "deepseek-v4.1-flash-1017",
@@ -3116,8 +3389,47 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-04",
+     "dataDate": "2026-11-24",
      "source": "https://opencode.ai/docs/go/: $200/month for DeepSeek V4.1 Flash (Peak; OpenCode lists the current snapshot, 1017) at $0.006 / $0.3 / $1.2"
+    }
+   ]
+  },
+  {
+   "id": "aliyun_token_pro_cn",
+   "name": "Alibaba Cloud Token Plan Pro (China)",
+   "provider": "Alibaba",
+   "kind": "lab",
+   "scenario": null,
+   "group": "aliyun_token_pro_cn",
+   "fee": 46.81,
+   "localPrice": "¥312",
+   "offers": [
+    {
+     "modelId": "qwen4-max",
+     "usdPerMtok": 0.020711741955246575,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-16",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "qwen3.8-max",
+     "usdPerMtok": 0.04528489297979578,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
+    },
+    {
+     "modelId": "glm-5.3",
+     "usdPerMtok": 0.05335894374494894,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-09",
+     "source": "https://platform.qianwenai.com/docs/token-plan/personal/token-plan-personal-overview 官方四档 Credits；https://platform.qianwenai.com/docs/token-plan/token-plan-usage-quota 官方 Credits 示例；https://platform.qianwenai.com/docs/developer-guides/getting-started/model-prices 人民币三段价；aliyun-token-plan-credits-2026-11-11.json；aliyun-token-plan-adoption-round1-2026-11-21.json；mamaruo-qwen-tokenplan-lite-deepseek-v41-flash-1017-2026-11-19.json"
     }
    ]
   },
@@ -3361,6 +3673,15 @@
      "confidence": "low",
      "dataDate": "2026-10-16",
      "source": "5× the AI Pro quota (scaled from Google AI Pro: X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json)"
+    },
+    {
+     "modelId": "gemini-4-neon",
+     "usdPerMtok": 0.03730970137308654,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "low",
+     "dataDate": "2026-11-20",
+     "source": "5× the AI Pro quota (scaled from Google AI Pro: 维护者本机 Antigravity，新 Google AI Pro（与 Ultra 5x、已采用 Argon 行分开）：2026-11-20 7:51 AM PT 各表 100%，6:40 PM PT Gemini 周剩余 63%（37pp，刷新约 2026-11-27 7:40 AM PT）；Neon 277 次，7)"
     }
    ]
   },
@@ -3581,17 +3902,17 @@
    "kind": "lab",
    "scenario": null,
    "group": "kimi_max_cn",
-   "fee": 104.86,
+   "fee": 104.88,
    "localPrice": "¥699",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.03592326185353536,
+     "usdPerMtok": 0.055258166916363635,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
-     "dataDate": "2026-10-27",
-     "source": "官方新套餐页+维护者裁定v2=v1×1/2；kimi-v2-plans-round1-2026-10-26.json"
+     "dataDate": "2026-10-26~2026-11-02",
+     "source": "官方新套餐页+维护者裁定v2=v1×1/2；kimi-v2-plans-round1-2026-10-26.json；issue #182 直测换基"
     }
    ]
   },
@@ -3814,6 +4135,15 @@
      "confidence": "low",
      "dataDate": "2026-10-16",
      "source": "20× the AI Pro quota (scaled from Google AI Pro: X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json)"
+    },
+    {
+     "modelId": "gemini-4-neon",
+     "usdPerMtok": 0.01865578352236118,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "low",
+     "dataDate": "2026-11-20",
+     "source": "20× the AI Pro quota (scaled from Google AI Pro: 维护者本机 Antigravity，新 Google AI Pro（与 Ultra 5x、已采用 Argon 行分开）：2026-11-20 7:51 AM PT 各表 100%，6:40 PM PT Gemini 周剩余 63%（37pp，刷新约 2026-11-27 7:40 AM PT）；Neon 277 次，7)"
     }
    ]
   },
@@ -4013,17 +4343,17 @@
    "kind": "lab",
    "scenario": null,
    "group": "kimi_ultra_cn",
-   "fee": 209.87,
+   "fee": 209.91,
    "localPrice": "¥1399",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.03594895501467337,
+     "usdPerMtok": 0.05531225332854271,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
-     "dataDate": "2026-10-27",
-     "source": "官方新套餐页「Ultra为Max的2倍」+维护者裁定v2=v1×1/2；kimi-v2-plans-round1-2026-10-26.json"
+     "dataDate": "2026-10-26~2026-11-02",
+     "source": "官方新套餐页「Ultra为Max的2倍」+维护者裁定v2=v1×1/2；kimi-v2-plans-round1-2026-10-26.json；issue #182 直测换基"
     }
    ]
   },

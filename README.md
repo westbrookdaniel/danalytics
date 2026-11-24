@@ -23,7 +23,7 @@ The ratio is the share of list price a subscriber pays when they use their whole
 
 ChatGPT plans can also count OpenAI's early Codex limit resets, tracked by [Reset Beacon](https://resetbeacon.com/?filter=all), as extra allowance. OpenAI models with no measured ChatGPT allowance (GPT-6.1 Terra) are estimated from Codex's published credit rates.
 
-Vendors have renamed and reworked plans since the allowances were measured (Claude Max/Ultra, ChatGPT Pro 100/200/500, the X Subscription that replaced SuperGrok, Google AI Ultra, Kimi's CNY prices, GLM on z.ai). `scripts/build-data.mjs` applies the published changes, scaling unmeasured tiers by their official multiples as low-confidence estimates. OpenCode Go and Go Plus come from OpenCode's official per-model table in `data-src/opencode-go.json`.
+Vendors have renamed and reworked plans since the allowances were measured (Claude Max/Ultra, ChatGPT Pro 100/200/500, the X Subscription that replaced SuperGrok, Google AI Ultra, Kimi's and Alibaba Cloud's CNY prices, GLM on z.ai, MiniMax's closed global Token Plan). `scripts/build-data.mjs` applies the published changes, scaling unmeasured tiers by their official multiples as low-confidence estimates. OpenCode Go and Go Plus come from OpenCode's official per-model table in `data-src/opencode-go.json`.
 
 `scripts/build-data.mjs` documents the details: token mixes, API price fallbacks for models Real API Pricing doesn't price, hidden models, and how resets are counted.
 

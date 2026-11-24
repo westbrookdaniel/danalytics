@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-17",
+ "fetchedAt": "2026-11-24",
  "source": "https://artificialanalysis.ai/models",
  "models": {
   "claude-opus-5.5": [
@@ -3900,43 +3900,43 @@
     "suffix": "High",
     "intelligenceIndex": 60.025738829526,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 5.484780948230178,
+    "intelligenceIndexCostPerTask": 7.755545745286556,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.8771039166898146
+      "weightedCostPerTask": 1.2241925695444855
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.06390936065873529
+      "weightedCostPerTask": 0.09447564428076281
      },
      {
       "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.7113908956231779
+      "weightedCostPerTask": 1.005298420599429
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.3319482399182012
+      "weightedCostPerTask": 1.8027343513655203
      },
      {
       "slug": "omniscience",
-      "weightedCostPerTask": 0.0184733989
+      "weightedCostPerTask": 0.0369467978
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.021176153
+      "weightedCostPerTask": 0.042352306
      },
      {
       "slug": "hle-diamond",
-      "weightedCostPerTask": 0.08138023900000001
+      "weightedCostPerTask": 0.16276047800000001
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.24379593472764768
+      "weightedCostPerTask": 0.3907052761448875
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 2.135602809712601
+      "weightedCostPerTask": 2.996079901551472
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3948,9 +3948,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 2,
-     "output": 10,
-     "cacheHit": 0.1
+     "input": 4,
+     "output": 20,
+     "cacheHit": 0.2
     }
    },
    {
@@ -3959,43 +3959,43 @@
     "suffix": "Low",
     "intelligenceIndex": 54.2206114502924,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 5.221404723668021,
+    "intelligenceIndexCostPerTask": 7.186577262951972,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.7997603888511885
+      "weightedCostPerTask": 1.0800081554937757
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.03380240944978359
+      "weightedCostPerTask": 0.04490102588000222
      },
      {
       "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.6054520229204888
+      "weightedCostPerTask": 0.856627842224004
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.518402983766976
+      "weightedCostPerTask": 1.9777626130876362
      },
      {
       "slug": "omniscience",
-      "weightedCostPerTask": 0.0001139377
+      "weightedCostPerTask": 0.0002278754
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.009530474
+      "weightedCostPerTask": 0.019060948
      },
      {
       "slug": "hle-diamond",
-      "weightedCostPerTask": 0.0343339322
+      "weightedCostPerTask": 0.0686678644
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.1912291293553597
+      "weightedCostPerTask": 0.30551426937188897
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 2.028779445424225
+      "weightedCostPerTask": 2.833806669094666
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4007,9 +4007,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 2,
-     "output": 10,
-     "cacheHit": 0.1
+     "input": 4,
+     "output": 20,
+     "cacheHit": 0.2
     }
    },
    {
@@ -4018,43 +4018,43 @@
     "suffix": "Medium",
     "intelligenceIndex": 58.2587824022788,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 4.677653677420589,
+    "intelligenceIndexCostPerTask": 6.585776867225546,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.7584223560327658
+      "weightedCostPerTask": 1.059307978405552
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.05624039886378578
+      "weightedCostPerTask": 0.08258517742782952
      },
      {
       "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.6235858764113192
+      "weightedCostPerTask": 0.8820361115926918
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.1159395497072848
+      "weightedCostPerTask": 1.5109199771040676
      },
      {
       "slug": "omniscience",
-      "weightedCostPerTask": 0.0018966328
+      "weightedCostPerTask": 0.0037932656
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.011993197
+      "weightedCostPerTask": 0.023986394
      },
      {
       "slug": "hle-diamond",
-      "weightedCostPerTask": 0.0393047286
+      "weightedCostPerTask": 0.0786094572
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.1929945215540336
+      "weightedCostPerTask": 0.3089137907449558
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.8772764164514004
+      "weightedCostPerTask": 2.635624715150449
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4066,9 +4066,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 2,
-     "output": 10,
-     "cacheHit": 0.1
+     "input": 4,
+     "output": 20,
+     "cacheHit": 0.2
     }
    }
   ],
@@ -4317,43 +4317,43 @@
     "suffix": "High",
     "intelligenceIndex": 50.4121935905389,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 4.973304355775267,
+    "intelligenceIndexCostPerTask": 9.946608711550533,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.8741624070672435
+      "weightedCostPerTask": 1.748324814134487
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.030432821951646247
+      "weightedCostPerTask": 0.06086564390329249
      },
      {
       "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.6780140181187823
+      "weightedCostPerTask": 1.3560280362375645
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.4052728318171093
+      "weightedCostPerTask": 2.8105456636342185
      },
      {
       "slug": "omniscience",
-      "weightedCostPerTask": 0.0013664153999999999
+      "weightedCostPerTask": 0.0027328307999999997
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.012966569
+      "weightedCostPerTask": 0.025933138
      },
      {
       "slug": "hle-diamond",
-      "weightedCostPerTask": 0.0241777746
+      "weightedCostPerTask": 0.0483555492
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.11743799090095036
+      "weightedCostPerTask": 0.23487598180190072
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.8294735269195348
+      "weightedCostPerTask": 3.6589470538390696
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4365,9 +4365,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 2,
-     "output": 10,
-     "cacheHit": 0.1
+     "input": 4,
+     "output": 20,
+     "cacheHit": 0.2
     }
    },
    {
@@ -4376,43 +4376,43 @@
     "suffix": "Medium",
     "intelligenceIndex": 47.6040598289046,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 4.314621569087732,
+    "intelligenceIndexCostPerTask": 8.629243138175465,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.7120819217348444
+      "weightedCostPerTask": 1.4241638434696888
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.028314525676669172
+      "weightedCostPerTask": 0.056629051353338344
      },
      {
       "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.6424922769986513
+      "weightedCostPerTask": 1.2849845539973026
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.15450971963062
+      "weightedCostPerTask": 2.30901943926124
      },
      {
       "slug": "omniscience",
-      "weightedCostPerTask": 0.00016237549999999996
+      "weightedCostPerTask": 0.0003247509999999999
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.009486298
+      "weightedCostPerTask": 0.018972596
      },
      {
       "slug": "hle-diamond",
-      "weightedCostPerTask": 0.0022275494000000002
+      "weightedCostPerTask": 0.0044550988000000005
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.07823748884645014
+      "weightedCostPerTask": 0.15647497769290028
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.6871094133004967
+      "weightedCostPerTask": 3.3742188266009934
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4424,9 +4424,247 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 2,
-     "output": 10,
-     "cacheHit": 0.1
+     "input": 4,
+     "output": 20,
+     "cacheHit": 0.2
+    }
+   }
+  ],
+  "gemini-4-neon": [
+   {
+    "slug": "gemini-4-neon",
+    "name": "Gemini 4 Neon (Xhigh)",
+    "suffix": "Xhigh",
+    "intelligenceIndex": 61.3982491392674,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 6.444838101104699,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 1.0036992863143557
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.07246002418377502
+     },
+     {
+      "slug": "terminalbench-4-0",
+      "weightedCostPerTask": 0.6696523326075094
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 1.2972201616109285
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.0591876606
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.043749205500000006
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.19465650750000002
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.3464886309112457
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 2.7577242918768845
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 80503.36502483103,
+     "answer": 61127.46158142504,
+     "output": 141630.82660625607
+    },
+    "frontierCode20": 0.444105303030303,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 3,
+     "output": 15,
+     "cacheHit": 0.15
+    }
+   },
+   {
+    "slug": "gemini-4-neon-low",
+    "name": "Gemini 4 Neon (Low)",
+    "suffix": "Low",
+    "intelligenceIndex": 44.0831506204565,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 0.7452280945089245,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.1249704060511486
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.020371096031915413
+     },
+     {
+      "slug": "terminalbench-4-0",
+      "weightedCostPerTask": 0.12838286788836814
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.1423966436531477
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.0011993054999999999
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.015999564
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.008137360199999999
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.035942969989028004
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 0.26782788119531664
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 8903.79612769947,
+     "answer": 12822.035178414433,
+     "output": 21725.831306113905
+    },
+    "frontierCode20": 0.269490151515151,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 3,
+     "output": 15,
+     "cacheHit": 0.15
+    }
+   },
+   {
+    "slug": "gemini-4-neon-medium",
+    "name": "Gemini 4 Neon (Medium)",
+    "suffix": "Medium",
+    "intelligenceIndex": 54.8622945007349,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 1.9045555241044152,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.32516780991996574
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.030066427187259215
+     },
+     {
+      "slug": "terminalbench-4-0",
+      "weightedCostPerTask": 0.29241534220103166
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.363584390022609
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.00282993
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.018576223500000003
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.02796600780000001
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.10504983011014746
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 0.7388995633634021
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 23894.035289040716,
+     "answer": 26106.323093561077,
+     "output": 50000.35838260179
+    },
+    "frontierCode20": 0.369268434343434,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 3,
+     "output": 15,
+     "cacheHit": 0.15
+    }
+   },
+   {
+    "slug": "gemini-4-neon-high",
+    "name": "Gemini 4 Neon (High)",
+    "suffix": "High",
+    "intelligenceIndex": 59.6189441875232,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 3.7427499092845027,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.6339146918935014
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.04677812508786881
+     },
+     {
+      "slug": "terminalbench-4-0",
+      "weightedCostPerTask": 0.4919710166220768
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.7368081076719771
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.007029945449999999
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.023280381
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.07421315850000001
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.20631224661264586
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 1.5224422364464323
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 46280.28077020445,
+     "answer": 43907.49325713609,
+     "output": 90187.77402734055
+    },
+    "frontierCode20": 0.432772727272727,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 3,
+     "output": 15,
+     "cacheHit": 0.15
     }
    }
   ],
@@ -5287,6 +5525,67 @@
      "input": 2,
      "output": 6,
      "cacheHit": 0.25
+    }
+   }
+  ],
+  "qwen4-max": [
+   {
+    "slug": "qwen4-max",
+    "name": "Qwen4 Max",
+    "suffix": null,
+    "intelligenceIndex": 42.8914543287565,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 3.2681327300897323,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.8869758894907424
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.025688998359023805
+     },
+     {
+      "slug": "terminalbench-4-0",
+      "weightedCostPerTask": 0.6425101626821804
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.33596357311194885
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.0011817190499999997
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.012831988499999999
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.0122529165
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.04814781190610387
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 1.3025796704897332
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 68914.39256805157,
+     "answer": 36025.384219101674,
+     "output": 104939.77678715324
+    },
+    "frontierCode20": 0.264534595959596,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 1.5,
+     "output": 4.5,
+     "cacheHit": 0.075
     }
    }
   ],

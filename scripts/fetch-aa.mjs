@@ -30,6 +30,7 @@ const FAMILIES = {
   "gemini-4-carbon": "gemini-4-carbon",
   "gemini-4-hydrogen": "gemini-4-hydrogen",
   "gemini-4-argon": "gemini-4-argon",
+  "gemini-4-neon": "gemini-4-neon",
   "grok-4.7": "grok-4-7",
   "deepseek-v4.1-flash-1017": "deepseek-v4-1-flash-1017",
   "kimi-k3.1-pro": "kimi-k3-1-pro",
@@ -38,6 +39,7 @@ const FAMILIES = {
   "glm-5.3-flash": "glm-5-3-flash",
   "muse-wonder-1.0": "muse-wonder",
   "qwen3.8-max": "qwen3-8-max",
+  "qwen4-max": "qwen4-max",
   "mimo-v2.6-pro": "mimo-v2-6-pro",
   "minimax-m3.1-flash": "minimax-m3-1-flash",
 }

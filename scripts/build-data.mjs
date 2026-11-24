@@ -56,6 +56,8 @@ const MODELS = {
   "GPT-6 Sol": { pricingId: "gpt-6-sol", lab: "OpenAI", short: "GPT-6 Sol", superseded: true },
   "GPT-5.6 Sol": { pricingId: "gpt-5.6-sol", lab: "OpenAI", short: "GPT-5.6 Sol", superseded: true },
   "GPT-5.5": { pricingId: "gpt-5.5", lab: "OpenAI", short: "GPT-5.5", superseded: true },
+  // Released 2026-11-18. Measured on Google AI Pro (2026-11-20); Ultra fills in at its published multiples below.
+  "Gemini 4 Neon": { pricingId: "gemini-4-neon", lab: "Google", short: "Gemini 4 Neon" },
   "Gemini 4 Argon": { pricingId: "gemini-4-argon", lab: "Google", short: "Gemini 4 Argon" },
   // No plan allowance measured yet, so it charts at API price.
   "Gemini 4 Hydrogen": { pricingId: "gemini-4-hydrogen", lab: "Google", short: "Gemini 4 Hydrogen" },
@@ -88,17 +90,6 @@ const HIDDEN = new Set([
   "Beam 1.0",
 ]);
 
-// API $/Mtok for models with no metered row or list price in Real API Pricing.
-// Gemini 4 Argon: introductory price $0.10/$2/$10 on the low-cache mix (adopted.csv note), which its plan
-// allowance and Cognition's costs use. Everything else falls back to Artificial Analysis's list price below.
-const API_FALLBACK = {
-  "gemini-4-argon": {
-    usdPerMtok: blend({ cached: 0.1, input: 2, output: 10 }, MIX.lowCache),
-    basis: "list",
-    note: "Launch list price $0.10 / $2 / $10, low-cache mix",
-  },
-};
-
 const points = pricing.points;
 const mixFor = (lab) => (lab === "Anthropic" ? MIX.anthropic : lab === "Google" ? MIX.lowCache : MIX.standard);
 
@@ -107,9 +98,17 @@ function apiPrice(pricingId, lab, id) {
   const metered = points.filter((p) => p.billing === "metered" && p.model === pricingId);
   // DeepSeek has peak/off-peak API rows; list (peak) price is the honest comparison.
   const listRow = metered.find((p) => !/offpeak/.test(p.id)) ?? metered[0];
-  if (listRow) return { usdPerMtok: listRow.real_usd_per_mtok, basis: "metered", note: `${listRow.plan} metered API` };
-  if (API_FALLBACK[pricingId]) return API_FALLBACK[pricingId];
-  const withList = points.find((p) => p.model === pricingId && p.list_price);
+  if (listRow) {
+    // Real API Pricing prices Google's metered rows on the standard mix, but its Google plan allowances are measured on
+    // the low-cache mix. Re-blend those rows' list price on the low-cache mix so the subscription ratio compares like
+    // with like. Other rows keep Real API Pricing's own figure, which accounts for tiered prices (Haiku 5.5).
+    const lp = listRow.list_price;
+    const rowMix = MIX[listRow.workload] ?? MIX.standard;
+    const usdPerMtok = rowMix !== mixFor(lab) && lp?.currency === "USD" ? blend(lp, mixFor(lab)) : listRow.real_usd_per_mtok;
+    return { usdPerMtok, basis: "metered", note: `${listRow.plan} metered API` };
+  }
+  // Only USD list prices: some rows carry the CNY price list (e.g. Qwen4 Max on Alibaba Cloud).
+  const withList = points.find((p) => p.model === pricingId && p.list_price?.currency === "USD");
   if (withList) {
     const mix = withList.vendor === "Anthropic" ? MIX.anthropic : withList.vendor === "Google" ? MIX.lowCache : MIX.standard;
     return { usdPerMtok: blend(withList.list_price, mix), basis: "list", note: "Official list price on the standard mix" };
@@ -133,8 +132,11 @@ function apiPrice(pricingId, lab, id) {
 // rates and Kimi's v1 plans (replaced on 2026-10-26) are skipped.
 // Cursor's measured Ultra is the legacy plan (closed to new customers since its 2026-10 relaunch); the new Ultra
 // includes no third-party models and publishes no pool size, so Cursor drops out for now.
+// MiniMax stopped selling its global Token Plan on 2026-10-15 (platform.minimax.io/docs/m-plan/token-plan-notice.md,
+// read 2026-11-24); the global M Plan that replaced it has no measured allowance yet.
 const LEGACY_PLANS = new Set(["kimi_moderato_cn", "kimi_allegretto_cn", "kimi_allegro_cn", "cursor_ultra"]);
-const isLegacyPlan = (planId) => LEGACY_PLANS.has(planId) || /^glm_coding_\w+_cn_old_/.test(planId);
+const isLegacyPlan = (planId) =>
+  LEGACY_PLANS.has(planId) || /^glm_coding_\w+_cn_old_/.test(planId) || /^minimax_token_\w+_global$/.test(planId);
 // Resellers left out of the comparison: Factory Droid, Ollama, Devin and Command Code. Also left out: MiniMax's
 // annual-billing rows (every other plan here is monthly) and MiMo's night-only readings, which assume you code
 // only in Beijing off-peak hours; the day reading is the honest default.
@@ -184,9 +186,13 @@ function planMeta(planId) {
   }
   const mimo = planId.match(/^mimo_token_(lite|standard|pro|max)_day$/);
   if (mimo) return { name: `MiMo Token ${cap(mimo[1])}`, provider: "Xiaomi", kind: "lab" };
-  // MiniMax sells its token plans in China and globally at different prices; the M Plan is China-only.
-  const minimax = planId.match(/^minimax_token_(plus|max|ultra)_(cn|global)$/);
-  if (minimax) return { name: `MiniMax Token ${cap(minimax[1])}${minimax[2] === "cn" ? " (China)" : ""}`, provider: "MiniMax", kind: "lab" };
+  // MiniMax's China Token Plans; the global ones are legacy (see LEGACY_PLANS).
+  const minimax = planId.match(/^minimax_token_(plus|max|ultra)_cn$/);
+  if (minimax) return { name: `MiniMax Token ${cap(minimax[1])} (China)`, provider: "MiniMax", kind: "lab" };
+  // Alibaba Cloud Model Studio (Bailian) Token Plans, China site. The international site sells the same credits at USD
+  // prices whose per-model rates aren't verified, so only the CNY plans are kept.
+  const aliyun = planId.match(/^aliyun_token_(lite|essential|standard|pro)_cn$/);
+  if (aliyun) return { name: `Alibaba Cloud Token Plan ${cap(aliyun[1])}`, provider: "Alibaba", kind: "lab" };
   const mPlan = planId.match(/^minimax_m_plan_(go|explore|build)_cn$/);
   if (mPlan) return { name: `MiniMax M Plan ${cap(mPlan[1])} (China)`, provider: "MiniMax", kind: "lab" };
   return PLAN_META[planId] ?? null;
@@ -200,6 +206,8 @@ const EXTRA_MODELS = {
   "GPT-6.1 Terra": { pricingId: "gpt-6.1-terra", lab: "OpenAI", short: "GPT-6.1 Terra" },
   // Proprietary; only OpenCode Go among the plans kept here serves it.
   "Qwen3.8 Max": { pricingId: "qwen3.8-max", lab: "Other", short: "Qwen3.8 Max" },
+  // Proprietary; served by OpenCode Go and Alibaba Cloud's Token Plans.
+  "Qwen4 Max": { pricingId: "qwen4-max", lab: "Other", short: "Qwen4 Max" },
   "MiMo V2.6 Pro": { pricingId: "mimo-v2.6-pro", lab: "Open weights", short: "MiMo V2.6 Pro", openWeights: true },
   // Real API Pricing measures the preview; Artificial Analysis runs the release under the same name.
   "MiniMax M3.1 Flash": { pricingId: "minimax-m3.1-flash-preview", lab: "Open weights", short: "MiniMax M3.1 Flash", openWeights: true },
@@ -298,19 +306,23 @@ for (const [id, configs] of Object.entries(aa.models)) {
   }
 }
 
-// Gemini 4 Argon's $0.10 / $2 / $10 is an introductory price (to 2026-11-30, then $0.20 / $4 / $20). Cognition's
-// costs and the plan allowances use it. Artificial Analysis has switched between the two, so its Intelligence Index
-// costs use whichever price it lists to keep the subscription ratio on the same basis.
-const argonAA = aa.models["gemini-4-argon"]?.[0]?.prices;
-const intelligenceApiPrices = argonAA
-  ? {
-      "gemini-4-argon": {
-        usdPerMtok: blend({ cached: argonAA.cacheHit, input: argonAA.input, output: argonAA.output }, MIX.lowCache),
-        basis: "list",
-        note: `Artificial Analysis list price $${argonAA.cacheHit} / $${argonAA.input} / $${argonAA.output}, low-cache mix`,
-      },
-    }
-  : {};
+// Artificial Analysis computes its Intelligence Index costs at the price it lists for each model, which can differ
+// from the API price above: Gemini 4 Argon and Carbon have an introductory $0.10 / $2 / $10 to 2026-11-30 that
+// Cognition's runs and the plan allowances use, while Artificial Analysis already lists the regular $0.20 / $4 / $20.
+// Where the two differ, the Intelligence Index uses Artificial Analysis's price so the subscription ratio stays on the
+// same basis as its costs.
+const intelligenceApiPrices = {};
+for (const m of models) {
+  const p = aa.models[m.id]?.find((c) => c.prices?.input != null)?.prices;
+  if (!p || !m.api) continue;
+  const usdPerMtok = blend({ cached: p.cacheHit ?? p.input, input: p.input, output: p.output }, mixFor(m.lab));
+  if (Math.abs(usdPerMtok / m.api.usdPerMtok - 1) < 0.01) continue;
+  intelligenceApiPrices[m.id] = {
+    usdPerMtok,
+    basis: "list",
+    note: `Artificial Analysis list price $${p.cacheHit ?? p.input} / $${p.input} / $${p.output}`,
+  };
+}
 
 const benchmarks = [
   {
@@ -353,7 +365,7 @@ for (const p of points) {
       scenario: meta.scenario ?? null,
       group: meta.group ?? planId,
       fee: p.price_usd,
-      localPrice: p.local_price,
+      localPrice: p.local_price ?? (/^aliyun_token_/.test(planId) ? p.plan.match(/¥\d+/)?.[0] : null) ?? null,
       offers: [],
     });
   }
@@ -521,6 +533,18 @@ for (const plan of plans.values()) {
   if (plan.provider !== "Moonshot") continue;
   const cny = Number(plan.localPrice?.replace(/[^\d.]/g, ""));
   if (!cny) throw new Error(`Kimi plan ${plan.id} has no CNY price`);
+  const fee = +(cny / fx.rates.CNY).toFixed(2);
+  for (const o of plan.offers) o.usdPerMtok *= fee / plan.fee;
+  plan.fee = fee;
+  plan.name = `${plan.name} (China)`;
+}
+
+// Alibaba Cloud's Token Plans are CNY plans that Real API Pricing converts at an old rate; the CNY price is in the
+// plan name. Convert it at the FX snapshot like Kimi's; the allowance in tokens is unchanged.
+for (const plan of plans.values()) {
+  if (plan.provider !== "Alibaba") continue;
+  const cny = Number(plan.localPrice?.replace(/[^\d.]/g, ""));
+  if (!cny) throw new Error(`Alibaba plan ${plan.id} has no CNY price`);
   const fee = +(cny / fx.rates.CNY).toFixed(2);
   for (const o of plan.offers) o.usdPerMtok *= fee / plan.fee;
   plan.fee = fee;

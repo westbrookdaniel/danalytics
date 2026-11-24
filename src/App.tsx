@@ -66,7 +66,7 @@ const DEFAULT_MODELS = [
   "gpt-6.2-sol",
   "gpt-6.1-terra",
   "gpt-6-luna",
-  "gemini-4-carbon",
+  "gemini-4-neon",
   "grok-4.7",
   "kimi-k3.1-pro",
   "glm-5.3",
@@ -824,10 +824,11 @@ function Method() {
         <MethodSection title="Plan changes since the measurements">
           <p>
             Several vendors renamed or reworked their plans after the allowances were measured, so build-data applies the published changes on top
-            (official pages read 4 Nov 2026). Claude Max 5x and Max 20x are now Max and Ultra. ChatGPT's Pro tiers are Pro 100, 200 and 500: Pro 100's
+            (official pages read 24 Nov 2026). Claude Max 5x and Max 20x are now Max and Ultra. ChatGPT's Pro tiers are Pro 100, 200 and 500: Pro 100's
             allowance doubled on 29 Oct, and Pro 500 is scaled to about 50× Plus. SuperGrok became the X Subscription (Plus, Premium, Super, Ultra at 1×,
             4×, 15×, 50×), anchored on SuperGrok's measured allowance. Google AI Ultra 5x and 20x scale from AI Pro. OpenCode Go and Go Plus use OpenCode's
-            own per-model dollar limits. Anything scaled rather than measured is marked low-confidence. Cursor is left out: its current plans include no
+            own per-model dollar limits. Alibaba Cloud's and Kimi's China plans are converted from CNY at the current rate. MiniMax's global Token
+            Plan is left out: it closed to new customers on 15 Oct. Gemini 4 Argon and Carbon are on an introductory API price until 30 Nov. Anything scaled rather than measured is marked low-confidence. Cursor is left out: its current plans include no
             third-party models and publish no pool size.
           </p>
         </MethodSection>
