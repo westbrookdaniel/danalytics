@@ -21,6 +21,8 @@ const opencodeGo = read("data-src/opencode-go.json");
 const MIX = {
   standard: { cache: 0.97, input: 0.025, output: 0.005 },
   lowCache: { cache: 0.85, input: 0.145, output: 0.005 },
+  // Google plan allowances are measured on this mix (geminiTokenMix, revised to 94% cache reads on 2026-11-27).
+  gemini: { cache: 0.94, input: 0.055, output: 0.005 },
   // Anthropic bills uncached input as 5-minute cache writes (1.25× input).
   anthropic: { cache: 0.97, cacheWrite: 0.025, output: 0.005 },
 };
@@ -42,7 +44,8 @@ const MODELS = {
   "Claude Opus 5.5": { pricingId: "claude-opus-5.5", lab: "Anthropic", short: "Opus 5.5" },
   "Claude Sonnet 5.5": { pricingId: "claude-sonnet-5.5", lab: "Anthropic", short: "Sonnet 5.5" },
   "Claude Haiku 5.5": { pricingId: "claude-haiku-5.5", lab: "Anthropic", short: "Haiku 5.5" },
-  // Only Claude Pro has a measured Fable 5.2 allowance so far; Max and Ultra fall back to their other models.
+  // Claude Pro dropped Fable 5.2 when its launch promo ended (2026-11-16) and Max and Ultra have no measured Fable 5.2
+  // allowance, so it charts at API price.
   "Claude Fable 5.2": { pricingId: "claude-fable-5.2", lab: "Anthropic", short: "Fable 5.2" },
   "Claude Fable 5.1": { pricingId: "claude-fable-5.1", lab: "Anthropic", short: "Fable 5.1", superseded: true },
   "Claude Opus 5": { pricingId: "claude-opus-5", lab: "Anthropic", short: "Opus 5", superseded: true },
@@ -56,7 +59,7 @@ const MODELS = {
   "GPT-6 Sol": { pricingId: "gpt-6-sol", lab: "OpenAI", short: "GPT-6 Sol", superseded: true },
   "GPT-5.6 Sol": { pricingId: "gpt-5.6-sol", lab: "OpenAI", short: "GPT-5.6 Sol", superseded: true },
   "GPT-5.5": { pricingId: "gpt-5.5", lab: "OpenAI", short: "GPT-5.5", superseded: true },
-  // Released 2026-11-18. Measured on Google AI Pro (2026-11-20); Ultra fills in at its published multiples below.
+  // Released 2026-11-18. Measured on Google AI Pro and both Ultra tiers.
   "Gemini 4 Neon": { pricingId: "gemini-4-neon", lab: "Google", short: "Gemini 4 Neon" },
   "Gemini 4 Argon": { pricingId: "gemini-4-argon", lab: "Google", short: "Gemini 4 Argon" },
   // No plan allowance measured yet, so it charts at API price.
@@ -77,10 +80,11 @@ const MODELS = {
   // this has no plan allowances of its own and charts at API price.
   "DeepSeek V4.1 Flash 1017": { pricingId: "deepseek-v4.1-flash-1017", lab: "Open weights", short: "DeepSeek V4.1 Flash 1017", openWeights: true },
 };
-// Left out: Obsidian 3 (Cognition hides it too), plus SWE-2, SWE-2 Flash, Mistral Large 4, Inkling Small,
+// Left out: Obsidian 3 (Cognition hides it too), plus SWE-2.1, SWE-2, SWE-2 Flash, Mistral Large 4, Inkling Small,
 // Inkling 2 Small, Muse Spark Open and Beam 1.0, which are niche, unpriced or near-zero on these benchmarks.
 const HIDDEN = new Set([
   "Obsidian 3",
+  "SWE-2.1",
   "SWE-2",
   "SWE-2 Flash",
   "Mistral Large 4",
@@ -91,7 +95,7 @@ const HIDDEN = new Set([
 ]);
 
 const points = pricing.points;
-const mixFor = (lab) => (lab === "Anthropic" ? MIX.anthropic : lab === "Google" ? MIX.lowCache : MIX.standard);
+const mixFor = (lab) => (lab === "Anthropic" ? MIX.anthropic : lab === "Google" ? MIX.gemini : MIX.standard);
 
 function apiPrice(pricingId, lab, id) {
   if (!pricingId) return null;
@@ -100,8 +104,8 @@ function apiPrice(pricingId, lab, id) {
   const listRow = metered.find((p) => !/offpeak/.test(p.id)) ?? metered[0];
   if (listRow) {
     // Real API Pricing prices Google's metered rows on the standard mix, but its Google plan allowances are measured on
-    // the low-cache mix. Re-blend those rows' list price on the low-cache mix so the subscription ratio compares like
-    // with like. Other rows keep Real API Pricing's own figure, which accounts for tiered prices (Haiku 5.5).
+    // the Gemini mix. Re-blend those rows' list price on the Gemini mix so the subscription ratio compares like with
+    // like. Other rows keep Real API Pricing's own figure, which accounts for tiered prices (Haiku 5.5).
     const lp = listRow.list_price;
     const rowMix = MIX[listRow.workload] ?? MIX.standard;
     const usdPerMtok = rowMix !== mixFor(lab) && lp?.currency === "USD" ? blend(lp, mixFor(lab)) : listRow.real_usd_per_mtok;
@@ -110,8 +114,7 @@ function apiPrice(pricingId, lab, id) {
   // Only USD list prices: some rows carry the CNY price list (e.g. Qwen4 Max on Alibaba Cloud).
   const withList = points.find((p) => p.model === pricingId && p.list_price?.currency === "USD");
   if (withList) {
-    const mix = withList.vendor === "Anthropic" ? MIX.anthropic : withList.vendor === "Google" ? MIX.lowCache : MIX.standard;
-    return { usdPerMtok: blend(withList.list_price, mix), basis: "list", note: "Official list price on the standard mix" };
+    return { usdPerMtok: blend(withList.list_price, mixFor(lab)), basis: "list", note: "Official list price on the standard mix" };
   }
   // Artificial Analysis lists the provider's price for each model it runs (e.g. the GPT-6 family, which Real API
   // Pricing only covers through plans).
@@ -137,10 +140,10 @@ function apiPrice(pricingId, lab, id) {
 const LEGACY_PLANS = new Set(["kimi_moderato_cn", "kimi_allegretto_cn", "kimi_allegro_cn", "cursor_ultra"]);
 const isLegacyPlan = (planId) =>
   LEGACY_PLANS.has(planId) || /^glm_coding_\w+_cn_old_/.test(planId) || /^minimax_token_\w+_global$/.test(planId);
-// Resellers left out of the comparison: Factory Droid, Ollama, Devin and Command Code. Also left out: MiniMax's
+// Resellers left out of the comparison: Factory Droid, Ollama, Devin, Command Code and OpenDesign. Also left out: MiniMax's
 // annual-billing rows (every other plan here is monthly) and MiMo's night-only readings, which assume you code
 // only in Beijing off-peak hours; the day reading is the honest default.
-const isExcludedPlan = (planId) => /^(droid_|ollama_|devin_|command_code_)/.test(planId) || /_annual$/.test(planId) || /^mimo_token_\w+_night$/.test(planId);
+const isExcludedPlan = (planId) => /^(droid_|ollama_|devin_|command_code_|opendesign_)/.test(planId) || /_annual$/.test(planId) || /^mimo_token_\w+_night$/.test(planId);
 
 const PLAN_META = {
   claude_pro: { name: "Claude Pro", provider: "Anthropic", kind: "lab" },
@@ -154,6 +157,8 @@ const PLAN_META = {
   chatgpt_pro_10x: { name: "ChatGPT Pro 10x", provider: "OpenAI", kind: "lab" },
   chatgpt_pro_20x: { name: "ChatGPT Pro 20x", provider: "OpenAI", kind: "lab" },
   google_ai_pro_us: { name: "Google AI Pro", provider: "Google", kind: "lab" },
+  google_ai_ultra_5x_us: { name: "Google AI Ultra 5x", provider: "Google", kind: "lab" },
+  google_ai_ultra_20x_us: { name: "Google AI Ultra 20x", provider: "Google", kind: "lab" },
   supergrok: { name: "SuperGrok", provider: "xAI", kind: "lab" },
   supergrok_plus: { name: "SuperGrok Plus", provider: "xAI", kind: "lab" },
   supergrok_heavy: { name: "SuperGrok Heavy", provider: "xAI", kind: "lab" },
@@ -307,8 +312,7 @@ for (const [id, configs] of Object.entries(aa.models)) {
 }
 
 // Artificial Analysis computes its Intelligence Index costs at the price it lists for each model, which can differ
-// from the API price above: Gemini 4 Argon and Carbon have an introductory $0.10 / $2 / $10 to 2026-11-30 that
-// Cognition's runs and the plan allowances use, while Artificial Analysis already lists the regular $0.20 / $4 / $20.
+// from the API price above (it did for Gemini 4 Argon and Carbon during their introductory pricing to 2026-11-30).
 // Where the two differ, the Intelligence Index uses Artificial Analysis's price so the subscription ratio stays on the
 // same basis as its costs.
 const intelligenceApiPrices = {};
@@ -493,25 +497,29 @@ for (const plan of [plans.get("chatgpt_pro_10x"), plans.get("chatgpt_pro_20x")])
 }
 derivePlan("chatgpt_pro_20x", { id: "chatgpt_pro_500", name: "ChatGPT Pro 500", fee: 500, scale: 2.5, note: "≈ 50× Plus: 25× at launch, doubled 2026-10-29" });
 
-// Anthropic (claude.com/pricing): Max is 5× Pro and Ultra 10× Pro weekly. Models measured only on Pro (Claude Fable 5.2
-// so far) are filled into Max and Ultra at those official multiples, as low-confidence estimates.
-const claudePro = plans.get("claude_pro");
-for (const [planId, multiple] of [["claude_max_5x", 5], ["claude_max_20x", 10]]) {
-  const plan = plans.get(planId);
-  for (const p of claudePro.offers) {
-    if (plan.offers.some((o) => o.modelId === p.modelId)) continue;
-    plan.offers.push({
-      ...p,
-      usdPerMtok: plan.fee / (tokensPerMonth(claudePro, p) * multiple),
-      confidence: "low",
-      source: `${multiple}× the Claude Pro allowance (official tier multiple); Pro: ${p.source.slice(0, 160)}`,
-    });
+/** Fill models a higher tier hasn't measured from the base tier at the tier's official multiple, as low-confidence estimates. */
+function fillFromBase(baseId, tiers, label) {
+  const base = plans.get(baseId);
+  for (const [planId, multiple] of tiers) {
+    const plan = plans.get(planId);
+    for (const p of base.offers) {
+      if (plan.offers.some((o) => o.modelId === p.modelId)) continue;
+      plan.offers.push({
+        ...p,
+        usdPerMtok: plan.fee / (tokensPerMonth(base, p) * multiple),
+        confidence: "low",
+        source: `${multiple}× the ${label} allowance (official tier multiple); ${label}: ${p.source.slice(0, 160)}`,
+      });
+    }
   }
 }
 
-// Google (support.google.com/googleone/answer/16286513): AI Ultra comes in 5× and 20× the AI Pro quota.
-derivePlan("google_ai_pro_us", { id: "google_ai_ultra_5x", name: "Google AI Ultra 5x", fee: 99.99, scale: 5, note: "5× the AI Pro quota" });
-derivePlan("google_ai_pro_us", { id: "google_ai_ultra_20x", name: "Google AI Ultra 20x", fee: 199.99, scale: 20, note: "20× the AI Pro quota" });
+// Anthropic (claude.com/pricing): Max is 5× Pro and Ultra 10× Pro weekly.
+fillFromBase("claude_pro", [["claude_max_5x", 5], ["claude_max_20x", 10]], "Claude Pro");
+
+// Google (support.google.com/googleone/answer/16286513): AI Ultra comes in 5× and 20× the AI Pro quota. Real API Pricing
+// measures Gemini 4 Neon on both tiers (about 6× and 20× Pro); other models fill in from Pro.
+fillFromBase("google_ai_pro_us", [["google_ai_ultra_5x_us", 5], ["google_ai_ultra_20x_us", 20]], "AI Pro");
 
 // xAI replaced SuperGrok with The X Subscription on 2026-10-12 (cursor.com/pricing): Plus $8, Premium $30, Super $100
 // and Ultra $200 at 1× / 4× / 15× / 50× Plus. No pool size is published. Premium replaces SuperGrok at the same price,

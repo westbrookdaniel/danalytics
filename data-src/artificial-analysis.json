@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-24",
+ "fetchedAt": "2026-12-08",
  "source": "https://artificialanalysis.ai/models",
  "models": {
   "claude-opus-5.5": [
@@ -7,7 +7,7 @@
     "slug": "claude-opus-5-5",
     "name": "Claude Opus 5.5 (Max, Default Fallback)",
     "suffix": "Max, Default Fallback",
-    "intelligenceIndex": 59.1060336078904,
+    "intelligenceIndex": 59.1249717392035,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 10.036409719512749,
     "intelligenceIndexEvalCosts": [
@@ -20,7 +20,7 @@
       "weightedCostPerTask": 0.07143775552710561
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.3109276120148785
      },
      {
@@ -53,7 +53,7 @@
      "answer": 52852.71462398103,
      "output": 173312.63885654428
     },
-    "frontierCode20": 0.464359595959596,
+    "frontierCode20": 0.468989141414141,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -79,7 +79,7 @@
       "weightedCostPerTask": 0.024630636423188947
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.20776504642643612
      },
      {
@@ -125,7 +125,7 @@
     "slug": "claude-opus-5-5-medium",
     "name": "Claude Opus 5.5 (Medium, Default Fallback)",
     "suffix": "Medium, Default Fallback",
-    "intelligenceIndex": 48.2081024960691,
+    "intelligenceIndex": 48.2586075465741,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 2.4510894376611723,
     "intelligenceIndexEvalCosts": [
@@ -138,7 +138,7 @@
       "weightedCostPerTask": 0.03192224642455344
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.4042978672513101
      },
      {
@@ -184,7 +184,7 @@
     "slug": "claude-opus-5-5-high",
     "name": "Claude Opus 5.5 (High, Default Fallback)",
     "suffix": "High, Default Fallback",
-    "intelligenceIndex": 51.8359958227294,
+    "intelligenceIndex": 51.7854907722244,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.4646622820973185,
     "intelligenceIndexEvalCosts": [
@@ -197,7 +197,7 @@
       "weightedCostPerTask": 0.034930580701925125
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.5118905183990514
      },
      {
@@ -243,7 +243,7 @@
     "slug": "claude-opus-5-5-xhigh",
     "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
     "suffix": "Xhigh, Default Fallback",
-    "intelligenceIndex": 57.4447060170507,
+    "intelligenceIndex": 57.5154105625052,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 6.047194490848774,
     "intelligenceIndexEvalCosts": [
@@ -256,7 +256,7 @@
       "weightedCostPerTask": 0.04390178155427155
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.877835633170967
      },
      {
@@ -289,7 +289,7 @@
      "answer": 39632.31061713469,
      "output": 103395.2669921104
     },
-    "frontierCode20": 0.437547474747475,
+    "frontierCode20": 0.442261111111111,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -304,7 +304,7 @@
     "slug": "claude-sonnet-5-5",
     "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
     "suffix": "Max, Default Fallback",
-    "intelligenceIndex": 54.54133407109,
+    "intelligenceIndex": 54.7282014953324,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 10.020621343395753,
     "intelligenceIndexEvalCosts": [
@@ -317,7 +317,7 @@
       "weightedCostPerTask": 0.051622199990514886
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.2646441608317138
      },
      {
@@ -350,7 +350,7 @@
      "answer": 79025.41932870955,
      "output": 285387.11335048935
     },
-    "frontierCode20": 0.416993434343434,
+    "frontierCode20": 0.419350252525253,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -363,7 +363,7 @@
     "slug": "claude-sonnet-5-5-low",
     "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
     "suffix": "Low, Default Fallback",
-    "intelligenceIndex": 25.649704549789,
+    "intelligenceIndex": 25.599199499284,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.5113424463897498,
     "intelligenceIndexEvalCosts": [
@@ -376,7 +376,7 @@
       "weightedCostPerTask": 0.012038807181478449
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.1284788105923259
      },
      {
@@ -422,7 +422,7 @@
     "slug": "claude-sonnet-5-5-medium",
     "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
     "suffix": "Medium, Default Fallback",
-    "intelligenceIndex": 30.8195522148431,
+    "intelligenceIndex": 30.8700572653482,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.7806560352024481,
     "intelligenceIndexEvalCosts": [
@@ -435,7 +435,7 @@
       "weightedCostPerTask": 0.013104907687167435
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.15781629739286834
      },
      {
@@ -481,7 +481,7 @@
     "slug": "claude-sonnet-5-5-high",
     "name": "Claude Sonnet 5.5 (High, Default Fallback)",
     "suffix": "High, Default Fallback",
-    "intelligenceIndex": 41.515109087048,
+    "intelligenceIndex": 41.4835446931087,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 1.6361294399784785,
     "intelligenceIndexEvalCosts": [
@@ -494,7 +494,7 @@
       "weightedCostPerTask": 0.015630540212937673
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.21862227174909823
      },
      {
@@ -527,7 +527,7 @@
      "answer": 26680.319554956302,
      "output": 58421.21201361332
     },
-    "frontierCode20": 0.257380050505051,
+    "frontierCode20": 0.255275757575758,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -540,7 +540,7 @@
     "slug": "claude-sonnet-5-5-xhigh",
     "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
     "suffix": "Xhigh, Default Fallback",
-    "intelligenceIndex": 49.9240327787242,
+    "intelligenceIndex": 49.8735277282191,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 4.091984916321919,
     "intelligenceIndexEvalCosts": [
@@ -553,7 +553,7 @@
       "weightedCostPerTask": 0.021119401057167468
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.6078427561993545
      },
      {
@@ -601,7 +601,7 @@
     "slug": "claude-haiku-5-5",
     "name": "Claude Haiku 5.5 (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 36.4845435880142,
+    "intelligenceIndex": 36.5350486385192,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.41100741536816304,
     "intelligenceIndexEvalCosts": [
@@ -614,7 +614,7 @@
       "weightedCostPerTask": 0.0021157947873248735
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.06518847460144606
      },
      {
@@ -673,7 +673,7 @@
       "weightedCostPerTask": 0.0007640262783251859
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.01185604005507249
      },
      {
@@ -732,7 +732,7 @@
       "weightedCostPerTask": 0.0009569938876194401
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.019378303790411753
      },
      {
@@ -778,7 +778,7 @@
     "slug": "claude-haiku-5-5-high",
     "name": "Claude Haiku 5.5 (High)",
     "suffix": "High",
-    "intelligenceIndex": 29.874315467743,
+    "intelligenceIndex": 29.9753255687531,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.15856031956679498,
     "intelligenceIndexEvalCosts": [
@@ -791,7 +791,7 @@
       "weightedCostPerTask": 0.0011343863941810403
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.03314793370029225
      },
      {
@@ -837,7 +837,7 @@
     "slug": "claude-haiku-5-5-xhigh",
     "name": "Claude Haiku 5.5 (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 34.6387759486628,
+    "intelligenceIndex": 34.5882708981578,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.24836110126596478,
     "intelligenceIndexEvalCosts": [
@@ -850,7 +850,7 @@
       "weightedCostPerTask": 0.0013807614442098014
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.04602907380768243
      },
      {
@@ -898,7 +898,7 @@
     "slug": "claude-fable-5-2",
     "name": "Claude Fable 5.2 (Max, Default Fallback)",
     "suffix": "Max, Default Fallback",
-    "intelligenceIndex": 64.563595756626,
+    "intelligenceIndex": 64.7656159586463,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 26.53855780398091,
     "intelligenceIndexEvalCosts": [
@@ -911,7 +911,7 @@
       "weightedCostPerTask": 0.22241591274403966
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 3.15897693022129
      },
      {
@@ -957,7 +957,7 @@
     "slug": "claude-fable-5-2-low",
     "name": "Claude Fable 5.2 (Low, Default Fallback)",
     "suffix": "Low, Default Fallback",
-    "intelligenceIndex": 53.9249388799182,
+    "intelligenceIndex": 53.8923138799182,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.097241904274546,
     "intelligenceIndexEvalCosts": [
@@ -970,7 +970,7 @@
       "weightedCostPerTask": 0.06391931730924605
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.43399185175244226
      },
      {
@@ -1016,7 +1016,7 @@
     "slug": "claude-fable-5-2-medium",
     "name": "Claude Fable 5.2 (Medium, Default Fallback)",
     "suffix": "Medium, Default Fallback",
-    "intelligenceIndex": 56.4083157101519,
+    "intelligenceIndex": 56.3220356596468,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.8026050641787634,
     "intelligenceIndexEvalCosts": [
@@ -1029,7 +1029,7 @@
       "weightedCostPerTask": 0.06658318675877178
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.5251012275091596
      },
      {
@@ -1075,7 +1075,7 @@
     "slug": "claude-fable-5-2-high",
     "name": "Claude Fable 5.2 (High, Default Fallback)",
     "suffix": "High, Default Fallback",
-    "intelligenceIndex": 61.8218785440284,
+    "intelligenceIndex": 61.8723835945334,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 9.078414777860381,
     "intelligenceIndexEvalCosts": [
@@ -1088,7 +1088,7 @@
       "weightedCostPerTask": 0.08456010438232674
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.3468788577499402
      },
      {
@@ -1147,7 +1147,7 @@
       "weightedCostPerTask": 0.11370283492342466
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 2.08121385936618
      },
      {
@@ -1195,7 +1195,7 @@
     "slug": "claude-fable-5-1",
     "name": "Claude Fable 5.1 (Max, Default Fallback)",
     "suffix": "Max, Default Fallback",
-    "intelligenceIndex": 49.1602124158081,
+    "intelligenceIndex": 49.2782199915657,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 12.993997201178466,
     "intelligenceIndexEvalCosts": [
@@ -1208,7 +1208,7 @@
       "weightedCostPerTask": 0.1295897593912957
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.8773036932846736
      },
      {
@@ -1241,7 +1241,7 @@
      "answer": 46554.11921333431,
      "output": 117940.93797164326
     },
-    "frontierCode20": 0.316248737373737,
+    "frontierCode20": 0.314014898989899,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -1267,7 +1267,7 @@
       "weightedCostPerTask": 0.07497459947946611
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.719780559010246
      },
      {
@@ -1313,7 +1313,7 @@
     "slug": "claude-fable-5-1-medium",
     "name": "Claude Fable 5.1 (Medium, Default Fallback)",
     "suffix": "Medium, Default Fallback",
-    "intelligenceIndex": 43.171597828284,
+    "intelligenceIndex": 43.222102878789,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 5.564264690221474,
     "intelligenceIndexEvalCosts": [
@@ -1326,7 +1326,7 @@
       "weightedCostPerTask": 0.08122693523029662
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.8975770183718929
      },
      {
@@ -1385,7 +1385,7 @@
       "weightedCostPerTask": 0.08767953057475941
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.1487481948006926
      },
      {
@@ -1431,7 +1431,7 @@
     "slug": "claude-fable-5-1-xhigh",
     "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
     "suffix": "Xhigh, Default Fallback",
-    "intelligenceIndex": 50.0216384248632,
+    "intelligenceIndex": 50.0408215056713,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 10.847474706140272,
     "intelligenceIndexEvalCosts": [
@@ -1444,7 +1444,7 @@
       "weightedCostPerTask": 0.10885941834869364
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.5528040223314872
      },
      {
@@ -1477,7 +1477,7 @@
      "answer": 41116.44893811668,
      "output": 97058.78804492486
     },
-    "frontierCode20": 0.357316919191919,
+    "frontierCode20": 0.355228787878788,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -1505,7 +1505,7 @@
       "weightedCostPerTask": 0.06580202812402931
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.9289100239966006
      },
      {
@@ -1645,7 +1645,7 @@
     "slug": "gpt-6-2-astra",
     "name": "GPT-6.2 Astra (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 62.1387990593969,
+    "intelligenceIndex": 62.189304109902,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.9979061566801852,
     "intelligenceIndexEvalCosts": [
@@ -1658,7 +1658,7 @@
       "weightedCostPerTask": 0.04742004008369172
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.4657998705285525
      },
      {
@@ -1717,7 +1717,7 @@
       "weightedCostPerTask": 0.02246386304296038
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.0795390170444278
      },
      {
@@ -1763,7 +1763,7 @@
     "slug": "gpt-6-2-astra-medium",
     "name": "GPT-6.2 Astra (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 56.9986252138657,
+    "intelligenceIndex": 57.0491302643707,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 1.6176877362867854,
     "intelligenceIndexEvalCosts": [
@@ -1776,7 +1776,7 @@
       "weightedCostPerTask": 0.0285043772137046
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.1754899184127889
      },
      {
@@ -1822,7 +1822,7 @@
     "slug": "gpt-6-2-astra-high",
     "name": "GPT-6.2 Astra (High)",
     "suffix": "High",
-    "intelligenceIndex": 60.0882280338247,
+    "intelligenceIndex": 60.2902482358449,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 2.073874957362806,
     "intelligenceIndexEvalCosts": [
@@ -1835,7 +1835,7 @@
       "weightedCostPerTask": 0.03382065198391852
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.24993687226927408
      },
      {
@@ -1881,7 +1881,7 @@
     "slug": "gpt-6-2-astra-xhigh",
     "name": "GPT-6.2 Astra (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 61.5602325371388,
+    "intelligenceIndex": 61.762252739159,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 2.5211433764120375,
     "intelligenceIndexEvalCosts": [
@@ -1894,7 +1894,7 @@
       "weightedCostPerTask": 0.03794808928633763
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.28807905202048795
      },
      {
@@ -1955,7 +1955,7 @@
       "weightedCostPerTask": 0.013533763633487728
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.12935358360529964
      },
      {
@@ -2014,7 +2014,7 @@
       "weightedCostPerTask": 0.006554291376261799
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.035003877441014776
      },
      {
@@ -2060,7 +2060,7 @@
     "slug": "gpt-6-2-sol-medium",
     "name": "GPT-6.2 Sol (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 52.6777305876603,
+    "intelligenceIndex": 52.4252053351351,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.40605590960076604,
     "intelligenceIndexEvalCosts": [
@@ -2073,7 +2073,7 @@
       "weightedCostPerTask": 0.008998889890621866
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.06774887038171429
      },
      {
@@ -2119,7 +2119,7 @@
     "slug": "gpt-6-2-sol-high",
     "name": "GPT-6.2 Sol (High)",
     "suffix": "High",
-    "intelligenceIndex": 54.8898658241942,
+    "intelligenceIndex": 54.8393607736891,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.563644652221075,
     "intelligenceIndexEvalCosts": [
@@ -2132,7 +2132,7 @@
       "weightedCostPerTask": 0.010455231293594177
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.07705673118269249
      },
      {
@@ -2178,7 +2178,7 @@
     "slug": "gpt-6-2-sol-xhigh",
     "name": "GPT-6.2 Sol (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 55.7351067246438,
+    "intelligenceIndex": 55.6340966236337,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.6479676730055945,
     "intelligenceIndexEvalCosts": [
@@ -2191,7 +2191,7 @@
       "weightedCostPerTask": 0.011864449430123486
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.09338873442079093
      },
      {
@@ -2252,7 +2252,7 @@
       "weightedCostPerTask": 0.07977961555688814
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.8498119471851334
      },
      {
@@ -2298,7 +2298,7 @@
     "slug": "gpt-6-astra-low",
     "name": "GPT-6 Astra (Low)",
     "suffix": "Low",
-    "intelligenceIndex": 43.3349823228524,
+    "intelligenceIndex": 43.4864974743676,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 1.4237229635663595,
     "intelligenceIndexEvalCosts": [
@@ -2311,7 +2311,7 @@
       "weightedCostPerTask": 0.04995425794534181
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.22485580260976215
      },
      {
@@ -2357,7 +2357,7 @@
     "slug": "gpt-6-astra-medium",
     "name": "GPT-6 Astra (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 51.5548393864113,
+    "intelligenceIndex": 51.7063545379264,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 2.732438933013427,
     "intelligenceIndexEvalCosts": [
@@ -2370,7 +2370,7 @@
       "weightedCostPerTask": 0.05885103741150899
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.4430107637760555
      },
      {
@@ -2416,7 +2416,7 @@
     "slug": "gpt-6-astra-high",
     "name": "GPT-6 Astra (High)",
     "suffix": "High",
-    "intelligenceIndex": 54.849838322506,
+    "intelligenceIndex": 54.900343373011,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.2385719685518306,
     "intelligenceIndexEvalCosts": [
@@ -2429,7 +2429,7 @@
       "weightedCostPerTask": 0.06475923848785373
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.40469926217499436
      },
      {
@@ -2475,7 +2475,7 @@
     "slug": "gpt-6-astra-xhigh",
     "name": "GPT-6 Astra (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 55.3057468569681,
+    "intelligenceIndex": 55.3562519074731,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.6589264906126227,
     "intelligenceIndexEvalCosts": [
@@ -2488,7 +2488,7 @@
       "weightedCostPerTask": 0.07031943574056776
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.5855482520522051
      },
      {
@@ -2536,7 +2536,7 @@
     "slug": "gpt-6-1-sol",
     "name": "GPT-6.1 Sol (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 54.6087338138148,
+    "intelligenceIndex": 54.6592388643199,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 1.2720632679446995,
     "intelligenceIndexEvalCosts": [
@@ -2549,7 +2549,7 @@
       "weightedCostPerTask": 0.014840974258735366
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.18227634618325742
      },
      {
@@ -2608,7 +2608,7 @@
       "weightedCostPerTask": 0.007971955693077893
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.03829418451399688
      },
      {
@@ -2667,7 +2667,7 @@
       "weightedCostPerTask": 0.009815179666235858
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.06137554705459501
      },
      {
@@ -2713,7 +2713,7 @@
     "slug": "gpt-6-1-sol-high",
     "name": "GPT-6.1 Sol (High)",
     "suffix": "High",
-    "intelligenceIndex": 50.3291231936536,
+    "intelligenceIndex": 50.2786181431485,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.5909853515780825,
     "intelligenceIndexEvalCosts": [
@@ -2726,7 +2726,7 @@
       "weightedCostPerTask": 0.011289027354615129
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.08281767981765116
      },
      {
@@ -2772,7 +2772,7 @@
     "slug": "gpt-6-1-sol-xhigh",
     "name": "GPT-6.1 Sol (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 52.458219253291,
+    "intelligenceIndex": 52.407714202786,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.7639949356156494,
     "intelligenceIndexEvalCosts": [
@@ -2785,7 +2785,7 @@
       "weightedCostPerTask": 0.012527894630593941
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.10259491542428137
      },
      {
@@ -2833,7 +2833,7 @@
     "slug": "gpt-6-1-terra",
     "name": "GPT-6.1 Terra (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 51.3265188577015,
+    "intelligenceIndex": 51.3907865344692,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.961108031081634,
     "intelligenceIndexEvalCosts": [
@@ -2846,7 +2846,7 @@
       "weightedCostPerTask": 0.009264252671692034
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.14853125323157165
      },
      {
@@ -2879,7 +2879,7 @@
      "answer": 20521.280464906326,
      "output": 59883.16471790417
     },
-    "frontierCode20": 0.423200505050505,
+    "frontierCode20": 0.42075101010101,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -2905,7 +2905,7 @@
       "weightedCostPerTask": 0.0039159140664961085
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.01066009786508095
      },
      {
@@ -2951,7 +2951,7 @@
     "slug": "gpt-6-1-terra-medium",
     "name": "GPT-6.1 Terra (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 38.1652076677975,
+    "intelligenceIndex": 38.1147026172924,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.16880458238389412,
     "intelligenceIndexEvalCosts": [
@@ -2964,7 +2964,7 @@
       "weightedCostPerTask": 0.004783602589414951
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.027565709168019596
      },
      {
@@ -3010,7 +3010,7 @@
     "slug": "gpt-6-1-terra-high",
     "name": "GPT-6.1 Terra (High)",
     "suffix": "High",
-    "intelligenceIndex": 42.4344508712563,
+    "intelligenceIndex": 42.5354609722664,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.2592796466169722,
     "intelligenceIndexEvalCosts": [
@@ -3023,7 +3023,7 @@
       "weightedCostPerTask": 0.005408247796816858
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.04375420474275898
      },
      {
@@ -3082,7 +3082,7 @@
       "weightedCostPerTask": 0.006379381998341831
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.06570154849421313
      },
      {
@@ -3128,7 +3128,7 @@
     "slug": "gpt-6-1-terra-non-reasoning",
     "name": "GPT-6.1 Terra (Non-reasoning)",
     "suffix": "Non-reasoning",
-    "intelligenceIndex": 30.515898867357,
+    "intelligenceIndex": 30.465393816852,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.22589585897456366,
     "intelligenceIndexEvalCosts": [
@@ -3141,7 +3141,7 @@
       "weightedCostPerTask": 0.004377037239035969
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.03787740291667734
      },
      {
@@ -3202,7 +3202,7 @@
       "weightedCostPerTask": 0.0018199822210224262
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.023621085607736896
      },
      {
@@ -3261,7 +3261,7 @@
       "weightedCostPerTask": 0.0002939249532992669
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.0005448337009257048
      },
      {
@@ -3320,7 +3320,7 @@
       "weightedCostPerTask": 0.0008285584442026927
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.007156543103673528
      },
      {
@@ -3366,7 +3366,7 @@
     "slug": "gpt-6-luna-high",
     "name": "GPT-6 Luna (High)",
     "suffix": "High",
-    "intelligenceIndex": 21.4290170864582,
+    "intelligenceIndex": 21.4795221369633,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.07294776473194697,
     "intelligenceIndexEvalCosts": [
@@ -3379,7 +3379,7 @@
       "weightedCostPerTask": 0.0010374849633572629
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.012040055149702272
      },
      {
@@ -3438,7 +3438,7 @@
       "weightedCostPerTask": 0.0011649147300352494
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.019817831002525446
      },
      {
@@ -3497,7 +3497,7 @@
       "weightedCostPerTask": 0.0007132040564150087
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.00446207812657598
      },
      {
@@ -3545,7 +3545,7 @@
     "slug": "gpt-6-sol",
     "name": "GPT-6 Sol (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 44.1555010304265,
+    "intelligenceIndex": 44.1049959799214,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 2.465800491412395,
     "intelligenceIndexEvalCosts": [
@@ -3558,7 +3558,7 @@
       "weightedCostPerTask": 0.017888624893672295
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.4003379341944657
      },
      {
@@ -3705,9 +3705,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 4,
-     "output": 20,
-     "cacheHit": 0.4
+     "input": 5,
+     "output": 30,
+     "cacheHit": 0.5
     }
    },
    {
@@ -3723,9 +3723,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 4,
-     "output": 20,
-     "cacheHit": 0.4
+     "input": 5,
+     "output": 30,
+     "cacheHit": 0.5
     }
    },
    {
@@ -3741,9 +3741,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 4,
-     "output": 20,
-     "cacheHit": 0.4
+     "input": 5,
+     "output": 30,
+     "cacheHit": 0.5
     }
    },
    {
@@ -3759,9 +3759,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 4,
-     "output": 20,
-     "cacheHit": 0.4
+     "input": 5,
+     "output": 30,
+     "cacheHit": 0.5
     }
    },
    {
@@ -3777,9 +3777,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 4,
-     "output": 20,
-     "cacheHit": 0.4
+     "input": 5,
+     "output": 30,
+     "cacheHit": 0.5
     }
    },
    {
@@ -3795,9 +3795,9 @@
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
-     "input": 4,
-     "output": 20,
-     "cacheHit": 0.4
+     "input": 5,
+     "output": 30,
+     "cacheHit": 0.5
     }
    }
   ],
@@ -3898,7 +3898,7 @@
     "slug": "gemini-4-carbon",
     "name": "Gemini 4 Carbon (High)",
     "suffix": "High",
-    "intelligenceIndex": 60.025738829526,
+    "intelligenceIndex": 60.1267489305361,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 7.755545745286556,
     "intelligenceIndexEvalCosts": [
@@ -3911,7 +3911,7 @@
       "weightedCostPerTask": 0.09447564428076281
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.005298420599429
      },
      {
@@ -3957,7 +3957,7 @@
     "slug": "gemini-4-carbon-low",
     "name": "Gemini 4 Carbon (Low)",
     "suffix": "Low",
-    "intelligenceIndex": 54.2206114502924,
+    "intelligenceIndex": 54.1701063997873,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 7.186577262951972,
     "intelligenceIndexEvalCosts": [
@@ -3970,7 +3970,7 @@
       "weightedCostPerTask": 0.04490102588000222
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.856627842224004
      },
      {
@@ -4016,7 +4016,7 @@
     "slug": "gemini-4-carbon-medium",
     "name": "Gemini 4 Carbon (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 58.2587824022788,
+    "intelligenceIndex": 58.3597925032889,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 6.585776867225546,
     "intelligenceIndexEvalCosts": [
@@ -4029,7 +4029,7 @@
       "weightedCostPerTask": 0.08258517742782952
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.8820361115926918
      },
      {
@@ -4077,7 +4077,7 @@
     "slug": "gemini-4-hydrogen",
     "name": "Gemini 4 Hydrogen (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 53.9192287317542,
+    "intelligenceIndex": 54.0707438832693,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.1601590757006157,
     "intelligenceIndexEvalCosts": [
@@ -4090,7 +4090,7 @@
       "weightedCostPerTask": 0.03580800631005138
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.3657172764611365
      },
      {
@@ -4138,23 +4138,23 @@
     "suffix": "Low",
     "intelligenceIndex": 26.8936694361562,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.2922227000200506,
+    "intelligenceIndexCostPerTask": 0.36737118527242985,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.03145815447478021
+      "weightedCostPerTask": 0.035716022468800464
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.008382566128778541
+      "weightedCostPerTask": 0.009307033143595303
      },
      {
-      "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.05256524670886362
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.06592881888879205
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.07000329666443181
+      "weightedCostPerTask": 0.09112549813200606
      },
      {
       "slug": "omniscience",
@@ -4170,11 +4170,11 @@
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.012247696690874998
+      "weightedCostPerTask": 0.012861780784798724
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.10682321155232138
+      "weightedCostPerTask": 0.14168950405443723
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4195,7 +4195,7 @@
     "slug": "gemini-4-hydrogen-medium",
     "name": "Gemini 4 Hydrogen (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 41.2329566992579,
+    "intelligenceIndex": 41.1319465982478,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.7979866055252406,
     "intelligenceIndexEvalCosts": [
@@ -4208,7 +4208,7 @@
       "weightedCostPerTask": 0.012168668440017126
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.15814724424738635
      },
      {
@@ -4254,7 +4254,7 @@
     "slug": "gemini-4-hydrogen-high",
     "name": "Gemini 4 Hydrogen (High)",
     "suffix": "High",
-    "intelligenceIndex": 50.7870826951304,
+    "intelligenceIndex": 50.9891028971506,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 1.8733140062520008,
     "intelligenceIndexEvalCosts": [
@@ -4267,7 +4267,7 @@
       "weightedCostPerTask": 0.018758774777009136
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.27986649858863644
      },
      {
@@ -4315,25 +4315,25 @@
     "slug": "gemini-4-argon",
     "name": "Gemini 4 Argon (High)",
     "suffix": "High",
-    "intelligenceIndex": 50.4121935905389,
+    "intelligenceIndex": 50.513203691549,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 9.946608711550533,
+    "intelligenceIndexCostPerTask": 7.061649020760525,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 1.748324814134487
+      "weightedCostPerTask": 1.2730501810840464
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.06086564390329249
+      "weightedCostPerTask": 0.054884943638427636
      },
      {
-      "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 1.3560280362375645
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.9633698334718082
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 2.8105456636342185
+      "weightedCostPerTask": 1.9135525828420208
      },
      {
       "slug": "omniscience",
@@ -4349,11 +4349,11 @@
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.23487598180190072
+      "weightedCostPerTask": 0.2093662320898606
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 3.6589470538390696
+      "weightedCostPerTask": 2.5704037296343607
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4374,7 +4374,7 @@
     "slug": "gemini-4-argon-medium",
     "name": "Gemini 4 Argon (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 47.6040598289046,
+    "intelligenceIndex": 47.7050699299147,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 8.629243138175465,
     "intelligenceIndexEvalCosts": [
@@ -4387,7 +4387,7 @@
       "weightedCostPerTask": 0.056629051353338344
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.2849845539973026
      },
      {
@@ -4435,7 +4435,7 @@
     "slug": "gemini-4-neon",
     "name": "Gemini 4 Neon (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 61.3982491392674,
+    "intelligenceIndex": 61.5497642907825,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 6.444838101104699,
     "intelligenceIndexEvalCosts": [
@@ -4448,7 +4448,7 @@
       "weightedCostPerTask": 0.07246002418377502
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.6696523326075094
      },
      {
@@ -4496,23 +4496,23 @@
     "suffix": "Low",
     "intelligenceIndex": 44.0831506204565,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.7452280945089245,
+    "intelligenceIndexCostPerTask": 0.8818959310856311,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.1249704060511486
+      "weightedCostPerTask": 0.13926783362967338
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.020371096031915413
+      "weightedCostPerTask": 0.021995120295840432
      },
      {
-      "slug": "terminalbench-4-0",
-      "weightedCostPerTask": 0.12838286788836814
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.15813122012991276
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.1423966436531477
+      "weightedCostPerTask": 0.17469168534243157
      },
      {
       "slug": "omniscience",
@@ -4528,11 +4528,11 @@
      },
      {
       "slug": "critpt-v2-hard",
-      "weightedCostPerTask": 0.035942969989028004
+      "weightedCostPerTask": 0.03715907153420731
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.26782788119531664
+      "weightedCostPerTask": 0.32531477045356577
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4553,7 +4553,7 @@
     "slug": "gemini-4-neon-medium",
     "name": "Gemini 4 Neon (Medium)",
     "suffix": "Medium",
-    "intelligenceIndex": 54.8622945007349,
+    "intelligenceIndex": 54.91279955124,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 1.9045555241044152,
     "intelligenceIndexEvalCosts": [
@@ -4566,7 +4566,7 @@
       "weightedCostPerTask": 0.030066427187259215
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.29241534220103166
      },
      {
@@ -4612,7 +4612,7 @@
     "slug": "gemini-4-neon-high",
     "name": "Gemini 4 Neon (High)",
     "suffix": "High",
-    "intelligenceIndex": 59.6189441875232,
+    "intelligenceIndex": 59.8209643895434,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.7427499092845027,
     "intelligenceIndexEvalCosts": [
@@ -4625,7 +4625,7 @@
       "weightedCostPerTask": 0.04677812508786881
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.4919710166220768
      },
      {
@@ -4673,7 +4673,7 @@
     "slug": "grok-4-7",
     "name": "Grok 4.7 (Xhigh)",
     "suffix": "Xhigh",
-    "intelligenceIndex": 35.4850117067196,
+    "intelligenceIndex": 35.3663261006589,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 7.771539401587139,
     "intelligenceIndexEvalCosts": [
@@ -4686,7 +4686,7 @@
       "weightedCostPerTask": 0.04774853367071939
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.2426062537369733
      },
      {
@@ -4719,7 +4719,7 @@
      "answer": 35090.43737094602,
      "output": 104530.9407206952
     },
-    "frontierCode20": 0.286575505050505,
+    "frontierCode20": 0.288764141414141,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -4745,7 +4745,7 @@
       "weightedCostPerTask": 0.02034788089050679
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.503333421638879
      },
      {
@@ -4791,7 +4791,7 @@
     "slug": "grok-4-7-high",
     "name": "Grok 4.7 (High)",
     "suffix": "High",
-    "intelligenceIndex": 35.2122962959703,
+    "intelligenceIndex": 35.1761675080915,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 6.18359556537658,
     "intelligenceIndexEvalCosts": [
@@ -4804,7 +4804,7 @@
       "weightedCostPerTask": 0.04247652803681724
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.7625757578218971
      },
      {
@@ -4837,7 +4837,7 @@
      "answer": 30943.77972860822,
      "output": 89127.17577396278
     },
-    "frontierCode20": 0.277836363636364,
+    "frontierCode20": 0.275427777777778,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -4852,7 +4852,7 @@
     "slug": "deepseek-v4-1-flash-1017",
     "name": "DeepSeek V4.1 Flash 1017 (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 32.5896393532027,
+    "intelligenceIndex": 32.4041772319906,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.60210514783598,
     "intelligenceIndexEvalCosts": [
@@ -4865,7 +4865,7 @@
       "weightedCostPerTask": 0.00869545266608313
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.08800788931797693
      },
      {
@@ -4898,7 +4898,7 @@
      "answer": 48346.660848396656,
      "output": 138961.70588646265
     },
-    "frontierCode20": 0.284711616161616,
+    "frontierCode20": 0.282448484848485,
     "frontierCode20Tokens": null,
     "isOpenWeights": true,
     "prices": {
@@ -4911,7 +4911,7 @@
     "slug": "deepseek-v4-1-flash-1017-high",
     "name": "DeepSeek V4.1 Flash 1017 (High)",
     "suffix": "High",
-    "intelligenceIndex": 28.6437391540402,
+    "intelligenceIndex": 28.7447492550503,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.45619449806633267,
     "intelligenceIndexEvalCosts": [
@@ -4924,7 +4924,7 @@
       "weightedCostPerTask": 0.006816059785576427
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.07829744053109795
      },
      {
@@ -4983,7 +4983,7 @@
       "weightedCostPerTask": 0.002214134172281157
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.04814670586601159
      },
      {
@@ -5031,7 +5031,7 @@
     "slug": "kimi-k3-1-pro",
     "name": "Kimi K3.1 Pro",
     "suffix": null,
-    "intelligenceIndex": 46.4526236744189,
+    "intelligenceIndex": 46.553633775429,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.6812002895742055,
     "intelligenceIndexEvalCosts": [
@@ -5044,7 +5044,7 @@
       "weightedCostPerTask": 0.04143776763703401
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.5265564268428178
      },
      {
@@ -5123,7 +5123,7 @@
       "weightedCostPerTask": 0.022815322139343747
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.9471263256022237
      },
      {
@@ -5171,7 +5171,7 @@
     "slug": "glm-5-3",
     "name": "GLM-5.3 (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 31.653381843882,
+    "intelligenceIndex": 31.5523717428719,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 5.009264601719954,
     "intelligenceIndexEvalCosts": [
@@ -5184,7 +5184,7 @@
       "weightedCostPerTask": 0.023022340810111726
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.8064202070800424
      },
      {
@@ -5243,7 +5243,7 @@
       "weightedCostPerTask": 0.01025062959983227
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.6404940828567455
      },
      {
@@ -5289,9 +5289,9 @@
   "glm-5.3-flash": [
    {
     "slug": "glm-5-3-flash",
-    "name": "GLM-5.3-Flash",
-    "suffix": null,
-    "intelligenceIndex": 27.803889160883,
+    "name": "GLM-5.3-Flash (Max)",
+    "suffix": "Max",
+    "intelligenceIndex": 27.742995221489,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.5833103440014082,
     "intelligenceIndexEvalCosts": [
@@ -5304,7 +5304,7 @@
       "weightedCostPerTask": 0.0016171765955884324
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.08891509918482425
      },
      {
@@ -5337,7 +5337,7 @@
      "answer": 31619.652746266514,
      "output": 134204.92538310282
     },
-    "frontierCode20": 0.176070454545455,
+    "frontierCode20": 0.172010858585859,
     "frontierCode20Tokens": null,
     "isOpenWeights": true,
     "prices": {
@@ -5352,7 +5352,7 @@
     "slug": "muse-wonder",
     "name": "Muse Wonder (Max)",
     "suffix": "Max",
-    "intelligenceIndex": 43.5748225998431,
+    "intelligenceIndex": 43.7263377513583,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 6.9520364786062245,
     "intelligenceIndexEvalCosts": [
@@ -5365,7 +5365,7 @@
       "weightedCostPerTask": 0.03582673676916286
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.2213200785999998
      },
      {
@@ -5424,7 +5424,7 @@
       "weightedCostPerTask": 0.03141021249987825
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.8100120626478791
      },
      {
@@ -5472,9 +5472,9 @@
     "slug": "qwen3-8-max",
     "name": "Qwen3.8 Max (0902)",
     "suffix": null,
-    "intelligenceIndex": 33.6545627367888,
+    "intelligenceIndex": 33.6861915246676,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 10.023891571541945,
+    "intelligenceIndexCostPerTask": 10.028465334776769,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -5485,12 +5485,12 @@
       "weightedCostPerTask": 0.019911801266293043
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 1.86760733252611
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.0067019811334694
+      "weightedCostPerTask": 1.0112757443682923
      },
      {
       "slug": "omniscience",
@@ -5514,11 +5514,11 @@
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
-     "reasoning": 119697.63000886558,
-     "answer": 51096.33150528048,
-     "output": 170793.96151414607
+     "reasoning": 119747.55500886557,
+     "answer": 51118.848550735034,
+     "output": 170866.4035596006
     },
-    "frontierCode20": 0.234232323232323,
+    "frontierCode20": 0.236340909090909,
     "frontierCode20Tokens": null,
     "isOpenWeights": false,
     "prices": {
@@ -5533,7 +5533,7 @@
     "slug": "qwen4-max",
     "name": "Qwen4 Max",
     "suffix": null,
-    "intelligenceIndex": 42.8914543287565,
+    "intelligenceIndex": 42.7904442277464,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 3.2681327300897323,
     "intelligenceIndexEvalCosts": [
@@ -5546,7 +5546,7 @@
       "weightedCostPerTask": 0.025688998359023805
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.6425101626821804
      },
      {
@@ -5594,7 +5594,7 @@
     "slug": "mimo-v2-6-pro",
     "name": "MiMo-V2.6-Pro",
     "suffix": null,
-    "intelligenceIndex": 29.8897833093321,
+    "intelligenceIndex": 29.9402883598371,
     "intelligenceIndexIsEstimated": false,
     "intelligenceIndexCostPerTask": 0.25718036275876155,
     "intelligenceIndexEvalCosts": [
@@ -5607,7 +5607,7 @@
       "weightedCostPerTask": 0.002113084625318502
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.04380502238483266
      },
      {
@@ -5657,7 +5657,7 @@
     "suffix": null,
     "intelligenceIndex": 29.0595214290458,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.49097067348453205,
+    "intelligenceIndexCostPerTask": 0.4920322621418618,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -5668,12 +5668,12 @@
       "weightedCostPerTask": 0.003324294469046582
      },
      {
-      "slug": "terminalbench-4-0",
+      "slug": "terminalbench-4-1",
       "weightedCostPerTask": 0.09241412160844685
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.07053947898732965
+      "weightedCostPerTask": 0.07160106764465939
      },
      {
       "slug": "omniscience",
@@ -5697,9 +5697,9 @@
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
-     "reasoning": 102940.58190337746,
-     "answer": 35235.7763938493,
-     "output": 138176.35829722678
+     "reasoning": 103112.54326701383,
+     "answer": 35265.021848394754,
+     "output": 138377.56511540856
     },
     "frontierCode20": 0.208218181818182,
     "frontierCode20Tokens": null,

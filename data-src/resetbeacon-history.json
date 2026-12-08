@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-24",
+ "fetched": "2026-12-08",
  "items": [
   {
    "id": "1968163721034994139",
@@ -654,7 +654,7 @@
    "date": "2026-09-07",
    "announcedAt": "2026-09-07T19:24:57.000Z",
    "eventKind": "scheduled",
-   "status": "missed",
+   "status": "completed",
    "scope": "all",
    "evidenceUrl": "/evidence/8f6e2f3b-6dad-475b-9099-32febaa6092c/"
   },
@@ -753,7 +753,7 @@
    "date": "2026-09-26",
    "announcedAt": "2026-09-26T21:41:35.000Z",
    "eventKind": "scheduled",
-   "status": "active",
+   "status": "expired",
    "scope": "all",
    "evidenceUrl": "/evidence/be1f590e-b1df-40f6-8b4b-fe027f57fec3/"
   },
@@ -978,7 +978,7 @@
    "date": "2026-10-14",
    "announcedAt": "2026-10-15T04:55:51.000Z",
    "eventKind": "intent",
-   "status": "expired",
+   "status": "completed",
    "scope": "all",
    "evidenceUrl": "/evidence/ab366285-d980-4828-81c8-6383c0574437/"
   },
@@ -987,7 +987,7 @@
    "date": "2026-10-14",
    "announcedAt": "2026-10-15T04:56:07.000Z",
    "eventKind": "scheduled",
-   "status": "missed",
+   "status": "completed",
    "scope": "all",
    "evidenceUrl": "/evidence/37f44b14-87d2-4fe3-93d9-ff3c02f05f4f/"
   },
@@ -1064,6 +1064,15 @@
    "evidenceUrl": "/evidence/ed91b497-d6c5-481f-88d5-aed165314e9b/"
   },
   {
+   "id": "2113492187770175603",
+   "date": "2026-10-22",
+   "announcedAt": "2026-10-23T04:46:19.007Z",
+   "eventKind": "intent",
+   "status": "expired",
+   "scope": "all",
+   "evidenceUrl": "/evidence/3716c69e-0c39-4a0c-aa73-2bd631781b69/"
+  },
+  {
    "id": "2113492502355562875",
    "date": "2026-10-23",
    "announcedAt": "2026-10-23T04:47:34.000Z",
@@ -1113,7 +1122,7 @@
    "date": "2026-10-27",
    "announcedAt": "2026-10-28T02:43:38.000Z",
    "eventKind": "scheduled",
-   "status": "missed",
+   "status": "completed",
    "scope": "all",
    "evidenceUrl": "/evidence/aa5f7cdb-4a64-4817-be49-8e0449771694/"
   },
@@ -1197,6 +1206,60 @@
    "status": "recorded",
    "scope": "all",
    "evidenceUrl": "/evidence/8671e7c9-4cc0-4141-8ce2-be6f81444311/"
+  },
+  {
+   "id": "2125299248782778588",
+   "date": "2026-11-24",
+   "announcedAt": "2026-11-24T18:43:21.000Z",
+   "eventKind": "policy_change",
+   "status": "recorded",
+   "scope": "unknown",
+   "evidenceUrl": "/evidence/d5f6172c-cb71-4b58-874e-8e311362a44b/"
+  },
+  {
+   "id": "2125784147889393806",
+   "date": "2026-11-25",
+   "announcedAt": "2026-11-26T02:50:10.000Z",
+   "eventKind": "policy_change",
+   "status": "recorded",
+   "scope": "unknown",
+   "evidenceUrl": "/evidence/bd6b7f66-f73f-4cc6-a51b-0ddd380e6fd3/"
+  },
+  {
+   "id": "2125853628250599730",
+   "date": "2026-11-25",
+   "announcedAt": "2026-11-26T07:26:16.000Z",
+   "eventKind": "policy_change",
+   "status": "recorded",
+   "scope": "all",
+   "evidenceUrl": "/evidence/f8b9241b-d9df-424a-a7b6-234e8b8b4a97/"
+  },
+  {
+   "id": "2127647342405054646",
+   "date": "2026-11-30",
+   "announcedAt": "2026-12-01T06:13:50.000Z",
+   "eventKind": "scheduled",
+   "status": "missed",
+   "scope": "all",
+   "evidenceUrl": "/evidence/c353c2b5-e558-45ec-bc4d-188165da022c/"
+  },
+  {
+   "id": "2127987172976529572",
+   "date": "2026-12-01",
+   "announcedAt": "2026-12-02T04:44:12.000Z",
+   "eventKind": "scheduled",
+   "status": "completed",
+   "scope": "all",
+   "evidenceUrl": "/evidence/af4a19e6-5afd-42d8-8de4-af4ea9d7743a/"
+  },
+  {
+   "id": "2128395632465576043",
+   "date": "2026-12-02",
+   "announcedAt": "2026-12-03T07:47:17.000Z",
+   "eventKind": "completed",
+   "status": "completed",
+   "scope": "all",
+   "evidenceUrl": "/evidence/23bb7efe-9582-48d7-972a-0cf138284fd9/"
   }
  ]
 }

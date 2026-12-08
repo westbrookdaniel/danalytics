@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-24",
+ "generatedAt": "2026-12-08",
  "sources": {
   "pricing": {
    "name": "Real API Pricing",
    "url": "https://github.com/Fei2411/real-api-pricing",
-   "snapshot": "2026-11-21"
+   "snapshot": "2026-12-08"
   },
   "reference": {
    "name": "mypriors FrontierCode 2.0",
@@ -35,18 +35,18 @@
   }
  },
  "fx": {
-  "date": "2026-11-23",
+  "date": "2026-12-08",
   "source": "ECB reference rates via Frankfurter",
   "rates": {
    "USD": 1,
-   "AUD": 1.5113,
-   "CAD": 1.4362,
-   "CNY": 6.6647,
-   "EUR": 0.91416,
-   "GBP": 0.76491,
-   "INR": 92.92,
-   "JPY": 159.07,
-   "NZD": 1.8355
+   "AUD": 1.5202,
+   "CAD": 1.4262,
+   "CNY": 6.6735,
+   "EUR": 0.922,
+   "GBP": 0.76978,
+   "INR": 92.54,
+   "JPY": 160.66,
+   "NZD": 1.8506
   }
  },
  "benchmarks": [
@@ -59,13 +59,13 @@
    "source": {
     "name": "Artificial Analysis Intelligence Index v5",
     "url": "https://artificialanalysis.ai/evaluations/artificial-analysis-intelligence-index",
-    "fetched": "2026-11-24"
+    "fetched": "2026-12-08"
    },
    "results": {
     "claude-opus-5.5": [
      {
       "effort": "max",
-      "score": 59.11,
+      "score": 59.12,
       "apiCost": 10.036409719512749,
       "outputTokens": 173313,
       "harness": null,
@@ -83,7 +83,7 @@
      },
      {
       "effort": "medium",
-      "score": 48.21,
+      "score": 48.26,
       "apiCost": 2.4510894376611723,
       "outputTokens": 43817,
       "harness": null,
@@ -92,7 +92,7 @@
      },
      {
       "effort": "high",
-      "score": 51.84,
+      "score": 51.79,
       "apiCost": 3.4646622820973185,
       "outputTokens": 60071,
       "harness": null,
@@ -101,7 +101,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 57.44,
+      "score": 57.52,
       "apiCost": 6.047194490848774,
       "outputTokens": 103395,
       "harness": null,
@@ -112,7 +112,7 @@
     "claude-sonnet-5.5": [
      {
       "effort": "max",
-      "score": 54.54,
+      "score": 54.73,
       "apiCost": 10.020621343395753,
       "outputTokens": 285387,
       "harness": null,
@@ -121,7 +121,7 @@
      },
      {
       "effort": "low",
-      "score": 25.65,
+      "score": 25.6,
       "apiCost": 0.5113424463897498,
       "outputTokens": 20856,
       "harness": null,
@@ -130,7 +130,7 @@
      },
      {
       "effort": "medium",
-      "score": 30.82,
+      "score": 30.87,
       "apiCost": 0.7806560352024481,
       "outputTokens": 30746,
       "harness": null,
@@ -139,7 +139,7 @@
      },
      {
       "effort": "high",
-      "score": 41.52,
+      "score": 41.48,
       "apiCost": 1.6361294399784785,
       "outputTokens": 58421,
       "harness": null,
@@ -148,7 +148,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 49.92,
+      "score": 49.87,
       "apiCost": 4.091984916321919,
       "outputTokens": 122205,
       "harness": null,
@@ -159,7 +159,7 @@
     "claude-haiku-5.5": [
      {
       "effort": "max",
-      "score": 36.48,
+      "score": 36.54,
       "apiCost": 0.41100741536816304,
       "outputTokens": 225966,
       "harness": null,
@@ -186,7 +186,7 @@
      },
      {
       "effort": "high",
-      "score": 29.87,
+      "score": 29.98,
       "apiCost": 0.15856031956679498,
       "outputTokens": 88064,
       "harness": null,
@@ -195,7 +195,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 34.64,
+      "score": 34.59,
       "apiCost": 0.24836110126596478,
       "outputTokens": 136177,
       "harness": null,
@@ -206,7 +206,7 @@
     "claude-fable-5.2": [
      {
       "effort": "max",
-      "score": 64.56,
+      "score": 64.77,
       "apiCost": 26.53855780398091,
       "outputTokens": 273776,
       "harness": null,
@@ -215,7 +215,7 @@
      },
      {
       "effort": "low",
-      "score": 53.92,
+      "score": 53.89,
       "apiCost": 3.097241904274546,
       "outputTokens": 35860,
       "harness": null,
@@ -224,7 +224,7 @@
      },
      {
       "effort": "medium",
-      "score": 56.41,
+      "score": 56.32,
       "apiCost": 3.8026050641787634,
       "outputTokens": 43131,
       "harness": null,
@@ -233,7 +233,7 @@
      },
      {
       "effort": "high",
-      "score": 61.82,
+      "score": 61.87,
       "apiCost": 9.078414777860381,
       "outputTokens": 97841,
       "harness": null,
@@ -253,7 +253,7 @@
     "claude-fable-5.1": [
      {
       "effort": "max",
-      "score": 49.16,
+      "score": 49.28,
       "apiCost": 12.993997201178466,
       "outputTokens": 117941,
       "harness": null,
@@ -271,7 +271,7 @@
      },
      {
       "effort": "medium",
-      "score": 43.17,
+      "score": 43.22,
       "apiCost": 5.564264690221474,
       "outputTokens": 48545,
       "harness": null,
@@ -289,7 +289,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 50.02,
+      "score": 50.04,
       "apiCost": 10.847474706140272,
       "outputTokens": 97059,
       "harness": null,
@@ -311,7 +311,7 @@
     "gpt-6.2-astra": [
      {
       "effort": "max",
-      "score": 62.14,
+      "score": 62.19,
       "apiCost": 3.9979061566801852,
       "outputTokens": 41029,
       "harness": null,
@@ -329,7 +329,7 @@
      },
      {
       "effort": "medium",
-      "score": 57,
+      "score": 57.05,
       "apiCost": 1.6176877362867854,
       "outputTokens": 13165,
       "harness": null,
@@ -338,7 +338,7 @@
      },
      {
       "effort": "high",
-      "score": 60.09,
+      "score": 60.29,
       "apiCost": 2.073874957362806,
       "outputTokens": 17828,
       "harness": null,
@@ -347,7 +347,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 61.56,
+      "score": 61.76,
       "apiCost": 2.5211433764120375,
       "outputTokens": 22238,
       "harness": null,
@@ -376,7 +376,7 @@
      },
      {
       "effort": "medium",
-      "score": 52.68,
+      "score": 52.43,
       "apiCost": 0.40605590960076604,
       "outputTokens": 13651,
       "harness": null,
@@ -385,7 +385,7 @@
      },
      {
       "effort": "high",
-      "score": 54.89,
+      "score": 54.84,
       "apiCost": 0.563644652221075,
       "outputTokens": 20160,
       "harness": null,
@@ -394,7 +394,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 55.74,
+      "score": 55.63,
       "apiCost": 0.6479676730055945,
       "outputTokens": 24323,
       "harness": null,
@@ -414,7 +414,7 @@
      },
      {
       "effort": "low",
-      "score": 43.33,
+      "score": 43.49,
       "apiCost": 1.4237229635663595,
       "outputTokens": 9126,
       "harness": null,
@@ -423,7 +423,7 @@
      },
      {
       "effort": "medium",
-      "score": 51.55,
+      "score": 51.71,
       "apiCost": 2.732438933013427,
       "outputTokens": 18052,
       "harness": null,
@@ -432,7 +432,7 @@
      },
      {
       "effort": "high",
-      "score": 54.85,
+      "score": 54.9,
       "apiCost": 3.2385719685518306,
       "outputTokens": 23133,
       "harness": null,
@@ -441,7 +441,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 55.31,
+      "score": 55.36,
       "apiCost": 3.6589264906126227,
       "outputTokens": 26724,
       "harness": null,
@@ -452,7 +452,7 @@
     "gpt-6.1-sol": [
      {
       "effort": "max",
-      "score": 54.61,
+      "score": 54.66,
       "apiCost": 1.2720632679446995,
       "outputTokens": 67824,
       "harness": null,
@@ -479,7 +479,7 @@
      },
      {
       "effort": "high",
-      "score": 50.33,
+      "score": 50.28,
       "apiCost": 0.5909853515780825,
       "outputTokens": 22606,
       "harness": null,
@@ -488,7 +488,7 @@
      },
      {
       "effort": "xhigh",
-      "score": 52.46,
+      "score": 52.41,
       "apiCost": 0.7639949356156494,
       "outputTokens": 30241,
       "harness": null,
@@ -499,7 +499,7 @@
     "gpt-6.1-terra": [
      {
       "effort": "max",
-      "score": 51.33,
+      "score": 51.39,
       "apiCost": 0.961108031081634,
       "outputTokens": 59883,
       "harness": null,
@@ -517,7 +517,7 @@
      },
      {
       "effort": "medium",
-      "score": 38.17,
+      "score": 38.11,
       "apiCost": 0.16880458238389412,
       "outputTokens": 10875,
       "harness": null,
@@ -526,7 +526,7 @@
      },
      {
       "effort": "high",
-      "score": 42.43,
+      "score": 42.54,
       "apiCost": 0.2592796466169722,
       "outputTokens": 16746,
       "harness": null,
@@ -544,7 +544,7 @@
      },
      {
       "effort": "none",
-      "score": 30.52,
+      "score": 30.47,
       "apiCost": 0.22589585897456366,
       "outputTokens": 9488,
       "harness": null,
@@ -582,7 +582,7 @@
      },
      {
       "effort": "high",
-      "score": 21.43,
+      "score": 21.48,
       "apiCost": 0.07294776473194697,
       "outputTokens": 32839,
       "harness": null,
@@ -611,7 +611,7 @@
     "gpt-6-sol": [
      {
       "effort": "max",
-      "score": 44.16,
+      "score": 44.1,
       "apiCost": 2.465800491412395,
       "outputTokens": 53890,
       "harness": null,
@@ -622,7 +622,7 @@
     "gemini-4-carbon": [
      {
       "effort": "high",
-      "score": 60.03,
+      "score": 60.13,
       "apiCost": 7.755545745286556,
       "outputTokens": 122768,
       "harness": null,
@@ -631,7 +631,7 @@
      },
      {
       "effort": "low",
-      "score": 54.22,
+      "score": 54.17,
       "apiCost": 7.186577262951972,
       "outputTokens": 86165,
       "harness": null,
@@ -640,7 +640,7 @@
      },
      {
       "effort": "medium",
-      "score": 58.26,
+      "score": 58.36,
       "apiCost": 6.585776867225546,
       "outputTokens": 103012,
       "harness": null,
@@ -651,7 +651,7 @@
     "gemini-4-hydrogen": [
      {
       "effort": "xhigh",
-      "score": 53.92,
+      "score": 54.07,
       "apiCost": 3.1601590757006157,
       "outputTokens": 154406,
       "harness": null,
@@ -661,7 +661,7 @@
      {
       "effort": "low",
       "score": 26.89,
-      "apiCost": 0.2922227000200506,
+      "apiCost": 0.36737118527242985,
       "outputTokens": 14074,
       "harness": null,
       "source": "Artificial Analysis",
@@ -669,7 +669,7 @@
      },
      {
       "effort": "medium",
-      "score": 41.23,
+      "score": 41.13,
       "apiCost": 0.7979866055252406,
       "outputTokens": 39353,
       "harness": null,
@@ -678,7 +678,7 @@
      },
      {
       "effort": "high",
-      "score": 50.79,
+      "score": 50.99,
       "apiCost": 1.8733140062520008,
       "outputTokens": 84978,
       "harness": null,
@@ -689,8 +689,8 @@
     "gemini-4-argon": [
      {
       "effort": "high",
-      "score": 50.41,
-      "apiCost": 9.946608711550533,
+      "score": 50.51,
+      "apiCost": 7.061649020760525,
       "outputTokens": 116368,
       "harness": null,
       "source": "Artificial Analysis",
@@ -698,7 +698,7 @@
      },
      {
       "effort": "medium",
-      "score": 47.6,
+      "score": 47.71,
       "apiCost": 8.629243138175465,
       "outputTokens": 100407,
       "harness": null,
@@ -709,7 +709,7 @@
     "gemini-4-neon": [
      {
       "effort": "xhigh",
-      "score": 61.4,
+      "score": 61.55,
       "apiCost": 6.444838101104699,
       "outputTokens": 141631,
       "harness": null,
@@ -719,7 +719,7 @@
      {
       "effort": "low",
       "score": 44.08,
-      "apiCost": 0.7452280945089245,
+      "apiCost": 0.8818959310856311,
       "outputTokens": 21726,
       "harness": null,
       "source": "Artificial Analysis",
@@ -727,7 +727,7 @@
      },
      {
       "effort": "medium",
-      "score": 54.86,
+      "score": 54.91,
       "apiCost": 1.9045555241044152,
       "outputTokens": 50000,
       "harness": null,
@@ -736,7 +736,7 @@
      },
      {
       "effort": "high",
-      "score": 59.62,
+      "score": 59.82,
       "apiCost": 3.7427499092845027,
       "outputTokens": 90188,
       "harness": null,
@@ -747,7 +747,7 @@
     "grok-4.7": [
      {
       "effort": "xhigh",
-      "score": 35.49,
+      "score": 35.37,
       "apiCost": 7.771539401587139,
       "outputTokens": 104531,
       "harness": null,
@@ -765,7 +765,7 @@
      },
      {
       "effort": "high",
-      "score": 35.21,
+      "score": 35.18,
       "apiCost": 6.18359556537658,
       "outputTokens": 89127,
       "harness": null,
@@ -776,7 +776,7 @@
     "deepseek-v4.1-flash-1017": [
      {
       "effort": "max",
-      "score": 32.59,
+      "score": 32.4,
       "apiCost": 0.60210514783598,
       "outputTokens": 138962,
       "harness": null,
@@ -785,7 +785,7 @@
      },
      {
       "effort": "high",
-      "score": 28.64,
+      "score": 28.74,
       "apiCost": 0.45619449806633267,
       "outputTokens": 110430,
       "harness": null,
@@ -805,7 +805,7 @@
     "kimi-k3.1-pro": [
      {
       "effort": "na",
-      "score": 46.45,
+      "score": 46.55,
       "apiCost": 3.6812002895742055,
       "outputTokens": 72239,
       "harness": null,
@@ -827,7 +827,7 @@
     "glm-5.3": [
      {
       "effort": "max",
-      "score": 31.65,
+      "score": 31.55,
       "apiCost": 5.009264601719954,
       "outputTokens": 118987,
       "harness": null,
@@ -846,8 +846,8 @@
     ],
     "glm-5.3-flash": [
      {
-      "effort": "na",
-      "score": 27.8,
+      "effort": "max",
+      "score": 27.74,
       "apiCost": 0.5833103440014082,
       "outputTokens": 134205,
       "harness": null,
@@ -858,7 +858,7 @@
     "muse-wonder-1.0": [
      {
       "effort": "max",
-      "score": 43.57,
+      "score": 43.73,
       "apiCost": 6.9520364786062245,
       "outputTokens": 96063,
       "harness": null,
@@ -878,9 +878,9 @@
     "qwen3.8-max": [
      {
       "effort": "na",
-      "score": 33.65,
-      "apiCost": 10.023891571541945,
-      "outputTokens": 170794,
+      "score": 33.69,
+      "apiCost": 10.028465334776769,
+      "outputTokens": 170866,
       "harness": null,
       "source": "Artificial Analysis",
       "estimated": false
@@ -889,7 +889,7 @@
     "qwen4-max": [
      {
       "effort": "na",
-      "score": 42.89,
+      "score": 42.79,
       "apiCost": 3.2681327300897323,
       "outputTokens": 104940,
       "harness": null,
@@ -900,7 +900,7 @@
     "mimo-v2.6-pro": [
      {
       "effort": "na",
-      "score": 29.89,
+      "score": 29.94,
       "apiCost": 0.25718036275876155,
       "outputTokens": 121073,
       "harness": null,
@@ -912,8 +912,8 @@
      {
       "effort": "na",
       "score": 29.06,
-      "apiCost": 0.49097067348453205,
-      "outputTokens": 138176,
+      "apiCost": 0.4920322621418618,
+      "outputTokens": 138378,
       "harness": null,
       "source": "Artificial Analysis",
       "estimated": false
@@ -921,15 +921,10 @@
     ]
    },
    "apiPrices": {
-    "gemini-4-argon": {
-     "usdPerMtok": 0.85,
+    "gpt-5.6-sol": {
+     "usdPerMtok": 0.76,
      "basis": "list",
-     "note": "Artificial Analysis list price $0.2 / $4 / $20"
-    },
-    "gemini-4-carbon": {
-     "usdPerMtok": 0.85,
-     "basis": "list",
-     "note": "Artificial Analysis list price $0.2 / $4 / $20"
+     "note": "Artificial Analysis list price $0.5 / $5 / $30"
     },
     "claude-haiku-5.5": {
      "usdPerMtok": 0.015325000000000002,
@@ -955,7 +950,7 @@
       "score": 17.32,
       "apiCost": 0.206,
       "outputTokens": 40659,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -963,7 +958,7 @@
       "score": 19.78,
       "apiCost": 0.274,
       "outputTokens": 57169,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -971,7 +966,7 @@
       "score": 20.19,
       "apiCost": 0.384,
       "outputTokens": 82220,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -981,7 +976,7 @@
       "score": 21.21,
       "apiCost": 3.007,
       "outputTokens": 28797,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -989,7 +984,7 @@
       "score": 22.25,
       "apiCost": 3.891,
       "outputTokens": 37911,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -997,7 +992,7 @@
       "score": 26.58,
       "apiCost": 5.386,
       "outputTokens": 54242,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1005,7 +1000,7 @@
       "score": 34.03,
       "apiCost": 8.68,
       "outputTokens": 92813,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1013,7 +1008,7 @@
       "score": 32.98,
       "apiCost": 11.457,
       "outputTokens": 119089,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1023,7 +1018,7 @@
       "score": 35.26,
       "apiCost": 2.623,
       "outputTokens": 23907,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1031,7 +1026,7 @@
       "score": 38.78,
       "apiCost": 3.103,
       "outputTokens": 28384,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1039,7 +1034,7 @@
       "score": 46.24,
       "apiCost": 8.402,
       "outputTokens": 75978,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1047,7 +1042,7 @@
       "score": 50.18,
       "apiCost": 17.734,
       "outputTokens": 156009,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1055,7 +1050,7 @@
       "score": 48.23,
       "apiCost": 55.868,
       "outputTokens": 417808,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1065,7 +1060,7 @@
       "score": 14.36,
       "apiCost": 3.189,
       "outputTokens": 47199,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1073,7 +1068,7 @@
       "score": 18.02,
       "apiCost": 5.181,
       "outputTokens": 73247,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1081,7 +1076,7 @@
       "score": 20.15,
       "apiCost": 7.516,
       "outputTokens": 100706,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -1091,7 +1086,7 @@
       "score": 8.01,
       "apiCost": 0.43,
       "outputTokens": 35321,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1099,7 +1094,7 @@
       "score": 12.86,
       "apiCost": 0.584,
       "outputTokens": 56914,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1107,7 +1102,7 @@
       "score": 14.95,
       "apiCost": 0.792,
       "outputTokens": 90044,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -1117,7 +1112,7 @@
       "score": 7.32,
       "apiCost": 1.9753,
       "outputTokens": 10332,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1125,7 +1120,7 @@
       "score": 14.65,
       "apiCost": 2.9515,
       "outputTokens": 16320,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1133,7 +1128,7 @@
       "score": 19.67,
       "apiCost": 3.8021,
       "outputTokens": 21907,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1141,7 +1136,7 @@
       "score": 23.62,
       "apiCost": 5.2771,
       "outputTokens": 30925,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1151,7 +1146,7 @@
       "score": 12.91,
       "apiCost": 1.451,
       "outputTokens": 9806,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1159,7 +1154,7 @@
       "score": 20.02,
       "apiCost": 2.36,
       "outputTokens": 15446,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1167,7 +1162,7 @@
       "score": 24.85,
       "apiCost": 3.166,
       "outputTokens": 20920,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1175,7 +1170,7 @@
       "score": 25.02,
       "apiCost": 3.83,
       "outputTokens": 26415,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1183,7 +1178,7 @@
       "score": 28.89,
       "apiCost": 5.503,
       "outputTokens": 38352,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1193,7 +1188,7 @@
       "score": 31.11,
       "apiCost": 2.437,
       "outputTokens": 8987,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1201,7 +1196,7 @@
       "score": 37.29,
       "apiCost": 3.493,
       "outputTokens": 14065,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1209,7 +1204,7 @@
       "score": 38.83,
       "apiCost": 4.277,
       "outputTokens": 18433,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1217,7 +1212,7 @@
       "score": 41.69,
       "apiCost": 4.539,
       "outputTokens": 20869,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1225,7 +1220,7 @@
       "score": 44.02,
       "apiCost": 6.676,
       "outputTokens": 36354,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1235,7 +1230,7 @@
       "score": 4.05,
       "apiCost": 0.023,
       "outputTokens": 6519,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1243,7 +1238,7 @@
       "score": 16.12,
       "apiCost": 0.092,
       "outputTokens": 31360,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1251,7 +1246,7 @@
       "score": 16.5,
       "apiCost": 0.115,
       "outputTokens": 42170,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1259,7 +1254,7 @@
       "score": 18.44,
       "apiCost": 0.132,
       "outputTokens": 50565,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1267,7 +1262,7 @@
       "score": 22.74,
       "apiCost": 0.174,
       "outputTokens": 79659,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1277,7 +1272,7 @@
       "score": 10.49,
       "apiCost": 0.4164,
       "outputTokens": 6487,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1285,7 +1280,7 @@
       "score": 22.05,
       "apiCost": 0.8225,
       "outputTokens": 13750,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1293,7 +1288,7 @@
       "score": 23.34,
       "apiCost": 1.0714,
       "outputTokens": 19393,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1301,7 +1296,7 @@
       "score": 30.45,
       "apiCost": 1.4432,
       "outputTokens": 28587,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1309,7 +1304,7 @@
       "score": 34.91,
       "apiCost": 2.3547,
       "outputTokens": 54181,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1319,7 +1314,7 @@
       "score": 25.74,
       "apiCost": 0.341,
       "outputTokens": 10042,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1327,7 +1322,7 @@
       "score": 30.27,
       "apiCost": 0.492,
       "outputTokens": 15686,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1335,7 +1330,7 @@
       "score": 35.09,
       "apiCost": 0.647,
       "outputTokens": 22419,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1343,7 +1338,7 @@
       "score": 33.03,
       "apiCost": 0.695,
       "outputTokens": 24789,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1351,7 +1346,7 @@
       "score": 39.65,
       "apiCost": 1.029,
       "outputTokens": 41479,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1361,7 +1356,7 @@
       "score": 38.07,
       "apiCost": 1.415,
       "outputTokens": 8154,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1369,7 +1364,7 @@
       "score": 42.2,
       "apiCost": 2.469,
       "outputTokens": 14364,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1377,7 +1372,7 @@
       "score": 43.56,
       "apiCost": 3.952,
       "outputTokens": 24452,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1385,7 +1380,7 @@
       "score": 44.12,
       "apiCost": 4.289,
       "outputTokens": 28568,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1393,7 +1388,7 @@
       "score": 44.19,
       "apiCost": 5.966,
       "outputTokens": 45974,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1403,7 +1398,7 @@
       "score": 33.14,
       "apiCost": 0.402,
       "outputTokens": 9789,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1411,7 +1406,7 @@
       "score": 38.29,
       "apiCost": 0.685,
       "outputTokens": 16457,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1419,7 +1414,7 @@
       "score": 39.72,
       "apiCost": 0.876,
       "outputTokens": 22415,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1427,7 +1422,7 @@
       "score": 39.78,
       "apiCost": 0.98,
       "outputTokens": 26387,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      },
      {
@@ -1435,7 +1430,7 @@
       "score": 43.76,
       "apiCost": 1.287,
       "outputTokens": 38078,
-      "harness": "codex",
+      "harness": "Codex",
       "source": "Cognition"
      }
     ],
@@ -1445,7 +1440,7 @@
       "score": 22.41,
       "apiCost": 3.977,
       "outputTokens": 63291,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1453,7 +1448,7 @@
       "score": 24.43,
       "apiCost": 5.688,
       "outputTokens": 123879,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1461,7 +1456,7 @@
       "score": 27.63,
       "apiCost": 6.514,
       "outputTokens": 148569,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -1471,7 +1466,7 @@
       "score": 31.53,
       "apiCost": 7.723,
       "outputTokens": 51553,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1479,7 +1474,7 @@
       "score": 40.9,
       "apiCost": 4.486,
       "outputTokens": 114385,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1487,7 +1482,7 @@
       "score": 42.62,
       "apiCost": 5.057,
       "outputTokens": 127641,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      }
     ],
@@ -1497,7 +1492,7 @@
       "score": 10.52,
       "apiCost": 0.353,
       "outputTokens": 14953,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1505,7 +1500,7 @@
       "score": 28.21,
       "apiCost": 0.901,
       "outputTokens": 37841,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1513,7 +1508,7 @@
       "score": 38.23,
       "apiCost": 2.404,
       "outputTokens": 85996,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1521,7 +1516,7 @@
       "score": 38.87,
       "apiCost": 4.953,
       "outputTokens": 153739,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      }
     ],
@@ -1531,7 +1526,7 @@
       "score": 27.41,
       "apiCost": 0.959,
       "outputTokens": 21049,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1539,7 +1534,7 @@
       "score": 38.16,
       "apiCost": 2.174,
       "outputTokens": 45888,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1547,7 +1542,7 @@
       "score": 46.24,
       "apiCost": 4.382,
       "outputTokens": 85592,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      },
      {
@@ -1555,7 +1550,7 @@
       "score": 44.83,
       "apiCost": 7.666,
       "outputTokens": 127992,
-      "harness": "antigravity-cli",
+      "harness": "Antigravity CLI",
       "source": "Cognition"
      }
     ],
@@ -1565,7 +1560,7 @@
       "score": 21.06,
       "apiCost": 3.873,
       "outputTokens": 38161,
-      "harness": "grok-build",
+      "harness": "Grok Build",
       "source": "Cognition"
      },
      {
@@ -1573,7 +1568,7 @@
       "score": 26.07,
       "apiCost": 8.028,
       "outputTokens": 72180,
-      "harness": "grok-build",
+      "harness": "Grok Build",
       "source": "Cognition"
      },
      {
@@ -1581,7 +1576,7 @@
       "score": 26.54,
       "apiCost": 11.094,
       "outputTokens": 94341,
-      "harness": "grok-build",
+      "harness": "Grok Build",
       "source": "Cognition"
      },
      {
@@ -1589,7 +1584,7 @@
       "score": 28.9,
       "apiCost": 14.36,
       "outputTokens": 110790,
-      "harness": "grok-build",
+      "harness": "Grok Build",
       "source": "Cognition"
      }
     ],
@@ -1599,7 +1594,7 @@
       "score": 10.59,
       "apiCost": 0.065,
       "outputTokens": 39366,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1607,7 +1602,7 @@
       "score": 14.05,
       "apiCost": 0.097,
       "outputTokens": 57582,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1615,7 +1610,7 @@
       "score": 19.27,
       "apiCost": 0.139,
       "outputTokens": 80993,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1623,7 +1618,7 @@
       "score": 22.92,
       "apiCost": 0.226,
       "outputTokens": 127735,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1631,7 +1626,7 @@
       "score": 28.93,
       "apiCost": 0.366,
       "outputTokens": 205112,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1641,7 +1636,7 @@
       "score": 11.32,
       "apiCost": 2.977,
       "outputTokens": 28740,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1649,7 +1644,7 @@
       "score": 18.85,
       "apiCost": 4.475,
       "outputTokens": 49854,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1657,7 +1652,7 @@
       "score": 18.43,
       "apiCost": 5.456,
       "outputTokens": 64271,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -1667,7 +1662,7 @@
       "score": 12.86,
       "apiCost": 1.877,
       "outputTokens": 20367,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1675,7 +1670,7 @@
       "score": 17.51,
       "apiCost": 2.358,
       "outputTokens": 27628,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      },
      {
@@ -1683,7 +1678,7 @@
       "score": 19.89,
       "apiCost": 3.033,
       "outputTokens": 37242,
-      "harness": "devin-cli",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -1693,7 +1688,7 @@
       "score": 21.6,
       "apiCost": 1.843,
       "outputTokens": 20301,
-      "harness": "muse",
+      "harness": "Muse Code",
       "source": "Cognition"
      },
      {
@@ -1701,7 +1696,7 @@
       "score": 23.92,
       "apiCost": 2.534,
       "outputTokens": 26714,
-      "harness": "muse",
+      "harness": "Muse Code",
       "source": "Cognition"
      },
      {
@@ -1709,7 +1704,7 @@
       "score": 24.92,
       "apiCost": 3.143,
       "outputTokens": 32832,
-      "harness": "muse",
+      "harness": "Muse Code",
       "source": "Cognition"
      },
      {
@@ -1717,7 +1712,7 @@
       "score": 25.32,
       "apiCost": 3.793,
       "outputTokens": 38672,
-      "harness": "muse",
+      "harness": "Muse Code",
       "source": "Cognition"
      }
     ],
@@ -1727,7 +1722,7 @@
       "score": 9.79,
       "apiCost": 4.195,
       "outputTokens": 40687,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1735,7 +1730,7 @@
       "score": 11.26,
       "apiCost": 5.588,
       "outputTokens": 57192,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1743,7 +1738,7 @@
       "score": 11.1,
       "apiCost": 6.316,
       "outputTokens": 62298,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1751,7 +1746,7 @@
       "score": 14.87,
       "apiCost": 9.133,
       "outputTokens": 88364,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1759,7 +1754,7 @@
       "score": 15.32,
       "apiCost": 12.129,
       "outputTokens": 125863,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1769,7 +1764,7 @@
       "score": 19.32,
       "apiCost": 3.276,
       "outputTokens": 26898,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1777,7 +1772,7 @@
       "score": 24.56,
       "apiCost": 5.217,
       "outputTokens": 39813,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1785,7 +1780,7 @@
       "score": 28.13,
       "apiCost": 8.361,
       "outputTokens": 59260,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1793,7 +1788,7 @@
       "score": 27.38,
       "apiCost": 11.093,
       "outputTokens": 76436,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1801,7 +1796,7 @@
       "score": 27.2,
       "apiCost": 12.997,
       "outputTokens": 88196,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1811,7 +1806,7 @@
       "score": 14.85,
       "apiCost": 0.746,
       "outputTokens": 14230,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1819,7 +1814,7 @@
       "score": 31.43,
       "apiCost": 1.699,
       "outputTokens": 30068,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1827,7 +1822,7 @@
       "score": 36.27,
       "apiCost": 2.423,
       "outputTokens": 41233,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1835,7 +1830,7 @@
       "score": 44.72,
       "apiCost": 5.184,
       "outputTokens": 88053,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1843,7 +1838,7 @@
       "score": 47.34,
       "apiCost": 12.821,
       "outputTokens": 201919,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1853,7 +1848,7 @@
       "score": 9.66,
       "apiCost": 0.369,
       "outputTokens": 11265,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1861,7 +1856,7 @@
       "score": 14.96,
       "apiCost": 0.482,
       "outputTokens": 14449,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1869,7 +1864,7 @@
       "score": 22.95,
       "apiCost": 1.066,
       "outputTokens": 27839,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1877,7 +1872,7 @@
       "score": 36.5,
       "apiCost": 3.315,
       "outputTokens": 80433,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      },
      {
@@ -1885,7 +1880,7 @@
       "score": 42.24,
       "apiCost": 19.941,
       "outputTokens": 514722,
-      "harness": "claude-code",
+      "harness": "Claude Code",
       "source": "Cognition"
      }
     ],
@@ -1895,7 +1890,7 @@
       "score": 1.34,
       "apiCost": 1.3592,
       "outputTokens": 23990,
-      "harness": "devin-cli-swe1",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
@@ -1905,14 +1900,14 @@
       "score": 15.51,
       "apiCost": 3.5209,
       "outputTokens": 89251,
-      "harness": "devin-cli-swe1",
+      "harness": "Devin CLI",
       "source": "Cognition"
      }
     ],
     "gpt-6.1-terra": [
      {
       "effort": "max",
-      "score": 42.32,
+      "score": 42.08,
       "apiCost": 1.2925148182201507,
       "outputTokens": null,
       "harness": "Artificial Analysis",
@@ -1962,8 +1957,8 @@
     "qwen3.8-max": [
      {
       "effort": "na",
-      "score": 23.42,
-      "apiCost": 6.711346540889797,
+      "score": 23.63,
+      "apiCost": 6.741838295788615,
       "outputTokens": null,
       "harness": "Artificial Analysis",
       "source": "Artificial Analysis"
@@ -1993,7 +1988,7 @@
      {
       "effort": "na",
       "score": 20.82,
-      "apiCost": 0.47026319324886434,
+      "apiCost": 0.4773404509643959,
       "outputTokens": null,
       "harness": "Artificial Analysis",
       "source": "Artificial Analysis"
@@ -2194,9 +2189,9 @@
    "superseded": false,
    "openWeights": false,
    "api": {
-    "usdPerMtok": 0.425,
+    "usdPerMtok": 0.508,
     "basis": "metered",
-    "note": "Gemini 4 Argon API (导入价至 11/30) metered API"
+    "note": "Gemini 4 Argon API metered API"
    }
   },
   {
@@ -2208,9 +2203,9 @@
    "superseded": false,
    "openWeights": false,
    "api": {
-    "usdPerMtok": 0.425,
+    "usdPerMtok": 0.508,
     "basis": "metered",
-    "note": "Gemini 4 Carbon API (导入价至 11/30) metered API"
+    "note": "Gemini 4 Carbon API metered API"
    }
   },
   {
@@ -2222,7 +2217,7 @@
    "superseded": false,
    "openWeights": false,
    "api": {
-    "usdPerMtok": 0.31875,
+    "usdPerMtok": 0.1905,
     "basis": "metered",
     "note": "Gemini 4 Hydrogen API metered API"
    }
@@ -2236,7 +2231,7 @@
    "superseded": false,
    "openWeights": false,
    "api": {
-    "usdPerMtok": 0.6375,
+    "usdPerMtok": 0.381,
     "basis": "metered",
     "note": "Gemini 4 Neon API metered API"
    }
@@ -2455,17 +2450,13 @@
   }
  ],
  "codexResets": {
-  "fetched": "2026-11-24",
+  "fetched": "2026-12-08",
   "url": "https://resetbeacon.com/?filter=all",
   "windowDays": 90,
   "providers": [
    "OpenAI"
   ],
   "dates": [
-   "2026-08-27",
-   "2026-08-29",
-   "2026-08-30",
-   "2026-09-07",
    "2026-09-12",
    "2026-09-26",
    "2026-10-02",
@@ -2476,10 +2467,11 @@
    "2026-10-17",
    "2026-10-19",
    "2026-10-24",
-   "2026-10-27"
+   "2026-10-27",
+   "2026-12-02"
   ],
-  "avgGapDays": 4.357142857142857,
-  "multiplier": 1.6065573770491806
+  "avgGapDays": 7.363636363636363,
+  "multiplier": 1
  },
  "plans": [
   {
@@ -2489,12 +2481,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "aliyun_token_lite_cn",
-   "fee": 5.85,
+   "fee": 5.84,
    "localPrice": "¥39",
    "offers": [
     {
      "modelId": "qwen4-max",
-     "usdPerMtok": 0.025899881008695648,
+     "usdPerMtok": 0.02585560770782609,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -2503,7 +2495,7 @@
     },
     {
      "modelId": "qwen3.8-max",
-     "usdPerMtok": 0.0566090246347826,
+     "usdPerMtok": 0.05651225707130435,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -2512,7 +2504,7 @@
     },
     {
      "modelId": "glm-5.3",
-     "usdPerMtok": 0.06674313834782608,
+     "usdPerMtok": 0.06662904751304348,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -2600,7 +2592,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for Grok 4.7 (≤200K tokens) at $0.5 / $2 / $6"
     },
     {
@@ -2609,7 +2601,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for GLM-5.3-Flash at $0.03 / $0.15 / $0.5"
     },
     {
@@ -2618,7 +2610,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $200/month for GLM-5.3 at $0.26 / $1.4 / $4.4"
     },
     {
@@ -2627,7 +2619,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for GPT 6 Luna (≤272K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
@@ -2636,26 +2628,26 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for Claude Haiku 5.5 (≤100K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
      "modelId": "gemini-4-argon",
-     "usdPerMtok": 0.14166666666666666,
+     "usdPerMtok": 0.33866666666666667,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
-     "source": "https://opencode.ai/docs/go/: $30/month for Gemini 4 Argon (50% off through 2026-11-30) at $0.1 / $2 / $10"
+     "dataDate": "2026-12-09",
+     "source": "https://opencode.ai/docs/go/: $15/month for Gemini 4 Argon at $0.2 / $4 / $20"
     },
     {
      "modelId": "kimi-k3.1-pro",
-     "usdPerMtok": 0.19599999999999998,
+     "usdPerMtok": 0.048999999999999995,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
-     "source": "https://opencode.ai/docs/go/: $15/month for Kimi K3.1 Pro at $0.2 / $2 / $10"
+     "dataDate": "2026-12-09",
+     "source": "https://opencode.ai/docs/go/: $60/month for Kimi K3.1 Pro at $0.2 / $2 / $10"
     },
     {
      "modelId": "kimi-k3",
@@ -2663,7 +2655,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for Kimi K3 at $0.3 / $3 / $15"
     },
     {
@@ -2672,7 +2664,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for MiMo-V2.6-Pro at $0.003625 / $0.435 / $0.87"
     },
     {
@@ -2681,7 +2673,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $20/month for MiniMax M3.1 Flash at $0.015 / $0.15 / $0.6"
     },
     {
@@ -2690,7 +2682,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for Qwen3.8 Max at $0.25 / $2 / $6"
     },
     {
@@ -2699,7 +2691,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $15/month for Qwen4 Max at $0.075 / $1.5 / $4.5"
     },
     {
@@ -2708,7 +2700,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $100/month for DeepSeek V4.1 Flash (Peak; OpenCode lists the current snapshot, 1017) at $0.006 / $0.3 / $1.2"
     }
    ]
@@ -2720,12 +2712,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "aliyun_token_essential_cn",
-   "fee": 11.85,
+   "fee": 11.84,
    "localPrice": "¥79",
    "offers": [
     {
      "modelId": "qwen4-max",
-     "usdPerMtok": 0.02331213983690987,
+     "usdPerMtok": 0.02329246714506438,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -2734,7 +2726,7 @@
     },
     {
      "modelId": "qwen3.8-max",
-     "usdPerMtok": 0.05096398667381974,
+     "usdPerMtok": 0.05092097909012876,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -2743,7 +2735,7 @@
     },
     {
      "modelId": "glm-5.3",
-     "usdPerMtok": 0.060051789309012865,
+     "usdPerMtok": 0.06000111269356223,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -2759,12 +2751,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "kimi_plus_cn",
-   "fee": 14.85,
+   "fee": 14.83,
    "localPrice": "¥99",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.07615384581315789,
+     "usdPerMtok": 0.07605128171105263,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3007,21 +2999,21 @@
    "offers": [
     {
      "modelId": "gemini-4-argon",
-     "usdPerMtok": 0.30287879,
+     "usdPerMtok": 0.18009009,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "low",
      "dataDate": "2026-10-16",
-     "source": "X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json"
+     "source": "X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json；gemini-token-mix-round2-2026-11-27.json"
     },
     {
      "modelId": "gemini-4-neon",
-     "usdPerMtok": 0.037294776,
+     "usdPerMtok": 0.021657638,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
-     "dataDate": "2026-11-20",
-     "source": "维护者本机 Antigravity，新 Google AI Pro（与 Ultra 5x、已采用 Argon 行分开）：2026-11-20 7:51 AM PT 各表 100%，6:40 PM PT Gemini 周剩余 63%（37pp，刷新约 2026-11-27 7:40 AM PT）；Neon 277 次，7:51:44 AM–6:40:38 PM PT（入 6,657,933 / 出 287,026 / 缓存读 49,013,359 / 缓存写 0，raw 55,958,318，命中 88.04%）；High 234 次 raw 35,353,418，XHigh 43 次 raw 20,604,900；issue #248；local-samples-round2-2026-11-20.json"
+     "dataDate": "2026-11-20~2026-12-03",
+     "source": "两段独立账号 Antigravity 实测按百分点合池（共 109pp、1,158 次调用、raw 250,266,508）：(1) 维护者本机 #248（2026-11-20 7:51 AM–6:40 PM PT，周剩 100%→63% = 37pp，277 次纯 Neon，入 6,657,933 / 出 287,026 / 缓存读 49,013,359 / 写 0，raw 55,958,318，命中 88.04%，worth $31.63）；(2) 社区样本 #279（some-du6e，2026-12-01 21:31Z–12-03 01:00Z，agy /quota 周剩 72%→0% = 72pp，881 次 Neon 占 raw 99.98%，入 7,985,105 / 出 826,119 / 缓存读 185,496,966 / 写 0，raw 194,308,190，命中 95.87%，worth $64.17）；issue #248；issue #279；local-samples-round2-2026-11-20.json；google-ai-pro-neon-community-issue279-2026-12-02.json；gemini-token-mix-round2-2026-11-27.json"
     }
    ]
   },
@@ -3147,13 +3139,13 @@
      "source": "issue #52（NTRYourWaifu）：两个 Pro 账号轮询 /api/oauth/usage seven_day %、按 message.id 去重，Opus 5.5 ≥95% 区段 1,396.81M raw = 周 +183pp；community-issues-round1-2026-09-29.json；另与 Reddit r/ClaudeCode 帖满窗段（grok_report 条目#1：151,193,723 raw = 周 13.333%）及维护者 2026-11-07 满 5h 窗（508 次，周份额 12.5%）按百分点合并；claude-adoption-round10-2026-09-25.json；local-samples-round1-2026-11-09.json"
     },
     {
-     "modelId": "claude-fable-5.2",
-     "usdPerMtok": 0.025575448,
+     "modelId": "claude-sonnet-5.5",
+     "usdPerMtok": 0.0052273915,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
-     "dataDate": "2026-11-09",
-     "source": "维护者本机 Claude Code：2026-11-09 19:56–20:19 PT，44 次 claude-fable-5-2（入 89 / 出 60,022 / 缓存读 9,410,355 / 1h 缓存写 282,950）；同一 5h 窗 15%→64%（+49pp）、同一周条 22%→29%（+7pp）；local-samples-round1-2026-11-09.json；https://platform.claude.com/docs/en/about-claude/pricing"
+     "dataDate": "2026-12-06~2026-12-08",
+     "source": "维护者本机 Claude Desktop（100% Claude Code，按 message.id 去重）：2026-12-06 19:09–12-08 00:26 PT 周进度 9%→31%（+22pp），930 次调用（929 次 Sonnet 5.5 + 1 次 Opus 5.5，raw 206.67M，读 202.29M/1h写 3.34M/入 1.9K/出 1.04M，命中 98.37%）；plan-usage-history.json + 2026-12-08 01:36 PT 截图；claude-pro-sonnet55-maintainer-2026-12-08.json"
     },
     {
      "modelId": "claude-opus-4.8",
@@ -3163,15 +3155,6 @@
      "confidence": "low",
      "dataDate": "2026-09-14~2026-09-22",
      "source": "由同套餐 claude-opus-5 25.89 亿 × 1.0"
-    },
-    {
-     "modelId": "claude-sonnet-5.5",
-     "usdPerMtok": 0.0032743942,
-     "unmetered": false,
-     "promoUntil": null,
-     "confidence": "low",
-     "dataDate": "2026-09-22~2026-09-27",
-     "source": "由同套餐 claude-opus-5.5 30.54 亿 × 2.0"
     },
     {
      "modelId": "claude-haiku-5.5",
@@ -3191,12 +3174,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "aliyun_token_standard_cn",
-   "fee": 20.86,
+   "fee": 20.83,
    "localPrice": "¥139",
    "offers": [
     {
      "modelId": "qwen4-max",
-     "usdPerMtok": 0.023070053433447094,
+     "usdPerMtok": 0.023036875024865917,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3205,7 +3188,7 @@
     },
     {
      "modelId": "qwen3.8-max",
-     "usdPerMtok": 0.05044830202047781,
+     "usdPerMtok": 0.050375749333008285,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3214,7 +3197,7 @@
     },
     {
      "modelId": "glm-5.3",
-     "usdPerMtok": 0.05943382279180886,
+     "usdPerMtok": 0.0593483474953681,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3230,12 +3213,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "kimi_pro_cn",
-   "fee": 29.86,
+   "fee": 29.82,
    "localPrice": "¥199",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.03068859203076923,
+     "usdPerMtok": 0.030647482061538462,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3281,7 +3264,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for Grok 4.7 (≤200K tokens) at $0.5 / $2 / $6"
     },
     {
@@ -3290,7 +3273,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $180/month for GLM-5.3-Flash at $0.03 / $0.15 / $0.5"
     },
     {
@@ -3299,7 +3282,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $400/month for GLM-5.3 at $0.26 / $1.4 / $4.4"
     },
     {
@@ -3308,7 +3291,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for GPT 6 Luna (≤272K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
@@ -3317,26 +3300,26 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for Claude Haiku 5.5 (≤100K tokens) at $0.01 / $0.1 / $0.5"
     },
     {
      "modelId": "gemini-4-argon",
-     "usdPerMtok": 0.14166666666666666,
+     "usdPerMtok": 0.33866666666666667,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
-     "source": "https://opencode.ai/docs/go/: $120/month for Gemini 4 Argon (50% off through 2026-11-30) at $0.1 / $2 / $10"
+     "dataDate": "2026-12-09",
+     "source": "https://opencode.ai/docs/go/: $60/month for Gemini 4 Argon at $0.2 / $4 / $20"
     },
     {
      "modelId": "kimi-k3.1-pro",
-     "usdPerMtok": 0.19599999999999998,
+     "usdPerMtok": 0.09799999999999999,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
-     "source": "https://opencode.ai/docs/go/: $60/month for Kimi K3.1 Pro at $0.2 / $2 / $10"
+     "dataDate": "2026-12-09",
+     "source": "https://opencode.ai/docs/go/: $120/month for Kimi K3.1 Pro at $0.2 / $2 / $10"
     },
     {
      "modelId": "kimi-k3",
@@ -3344,7 +3327,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for Kimi K3 at $0.3 / $3 / $15"
     },
     {
@@ -3353,7 +3336,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for MiMo-V2.6-Pro at $0.003625 / $0.435 / $0.87"
     },
     {
@@ -3362,7 +3345,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $80/month for MiniMax M3.1 Flash at $0.015 / $0.15 / $0.6"
     },
     {
@@ -3371,7 +3354,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for Qwen3.8 Max at $0.25 / $2 / $6"
     },
     {
@@ -3380,7 +3363,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $60/month for Qwen4 Max at $0.075 / $1.5 / $4.5"
     },
     {
@@ -3389,7 +3372,7 @@
      "unmetered": false,
      "promoUntil": null,
      "confidence": "high",
-     "dataDate": "2026-11-24",
+     "dataDate": "2026-12-09",
      "source": "https://opencode.ai/docs/go/: $200/month for DeepSeek V4.1 Flash (Peak; OpenCode lists the current snapshot, 1017) at $0.006 / $0.3 / $1.2"
     }
    ]
@@ -3401,12 +3384,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "aliyun_token_pro_cn",
-   "fee": 46.81,
+   "fee": 46.75,
    "localPrice": "¥312",
    "offers": [
     {
      "modelId": "qwen4-max",
-     "usdPerMtok": 0.020711741955246575,
+     "usdPerMtok": 0.020685194112535304,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3415,7 +3398,7 @@
     },
     {
      "modelId": "qwen3.8-max",
-     "usdPerMtok": 0.04528489297979578,
+     "usdPerMtok": 0.0452268478275038,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3424,7 +3407,7 @@
     },
     {
      "modelId": "glm-5.3",
-     "usdPerMtok": 0.05335894374494894,
+     "usdPerMtok": 0.05329054945687595,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -3656,32 +3639,32 @@
    ]
   },
   {
-   "id": "google_ai_ultra_5x",
+   "id": "google_ai_ultra_5x_us",
    "name": "Google AI Ultra 5x",
    "provider": "Google",
    "kind": "lab",
    "scenario": null,
-   "group": "google_ai_ultra_5x",
+   "group": "google_ai_ultra_5x_us",
    "fee": 99.99,
    "localPrice": null,
    "offers": [
     {
+     "modelId": "gemini-4-neon",
+     "usdPerMtok": 0.017763368,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "high",
+     "dataDate": "2026-11-23~2026-12-05",
+     "source": "维护者本机三段截屏核验实测按百分点加权合并（共 208pp、13,445 次纯 MODEL 调用、raw 3,016,233,556，跨两个独立 Google AI Ultra 5x $99.99/月账号，与 Pro #248 及 Ultra 20x #258 分开）：(1) #263（2026-11-23–11-25，36pp，1,904 次，raw 447,625,207，命中 94.17%，worth $191.84）；(2) round6 样本 A（2026-11-30 22:04–12-03 08:12 PT，周表打空 100pp，6,920 次，raw 1,750,779,487，命中 96.68%，worth $529.32）；(3) round6 样本 B（2026-12-01 02:06–12-05 00:04 PT，周表剩 28%＝72pp，4,621 次，raw 817,828,862，命中 92.08%，worth $394.03）；issue #263；local-samples-round5-2026-11-25.json；local-samples-round6-2026-12-05.json；gemini-token-mix-round2-2026-11-27.json"
+    },
+    {
      "modelId": "gemini-4-argon",
-     "usdPerMtok": 0.303000002122061,
+     "usdPerMtok": 0.18016216207203603,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "low",
      "dataDate": "2026-10-16",
-     "source": "5× the AI Pro quota (scaled from Google AI Pro: X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json)"
-    },
-    {
-     "modelId": "gemini-4-neon",
-     "usdPerMtok": 0.03730970137308654,
-     "unmetered": false,
-     "promoUntil": null,
-     "confidence": "low",
-     "dataDate": "2026-11-20",
-     "source": "5× the AI Pro quota (scaled from Google AI Pro: 维护者本机 Antigravity，新 Google AI Pro（与 Ultra 5x、已采用 Argon 行分开）：2026-11-20 7:51 AM PT 各表 100%，6:40 PM PT Gemini 周剩余 63%（37pp，刷新约 2026-11-27 7:40 AM PT）；Neon 277 次，7)"
+     "source": "5× the AI Pro allowance (official tier multiple); AI Pro: X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json；gemini-to"
     }
    ]
   },
@@ -3834,22 +3817,13 @@
      "source": "由同套餐 claude-opus-5.5 183.34 亿 × 19.52924726171056"
     },
     {
-     "modelId": "claude-fable-5.2",
-     "usdPerMtok": 0.025575448000000004,
-     "unmetered": false,
-     "promoUntil": null,
-     "confidence": "low",
-     "dataDate": "2026-11-09",
-     "source": "5× the Claude Pro allowance (official tier multiple); Pro: 维护者本机 Claude Code：2026-11-09 19:56–20:19 PT，44 次 claude-fable-5-2（入 89 / 出 60,022 / 缓存读 9,410,355 / 1h 缓存写 282,950）；同一 5h 窗 15%→64%（+49pp）、同一周条 22%→29%（+7pp）；lo"
-    },
-    {
      "modelId": "claude-opus-4.8",
      "usdPerMtok": 0.007724990299999999,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "low",
      "dataDate": "2026-09-14~2026-09-22",
-     "source": "5× the Claude Pro allowance (official tier multiple); Pro: 由同套餐 claude-opus-5 25.89 亿 × 1.0"
+     "source": "5× the Claude Pro allowance (official tier multiple); Claude Pro: 由同套餐 claude-opus-5 25.89 亿 × 1.0"
     }
    ]
   },
@@ -3902,12 +3876,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "kimi_max_cn",
-   "fee": 104.88,
+   "fee": 104.74,
    "localPrice": "¥699",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.055258166916363635,
+     "usdPerMtok": 0.055184405061212125,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
@@ -4118,32 +4092,32 @@
    ]
   },
   {
-   "id": "google_ai_ultra_20x",
+   "id": "google_ai_ultra_20x_us",
    "name": "Google AI Ultra 20x",
    "provider": "Google",
    "kind": "lab",
    "scenario": null,
-   "group": "google_ai_ultra_20x",
+   "group": "google_ai_ultra_20x_us",
    "fee": 199.99,
    "localPrice": null,
    "offers": [
     {
+     "modelId": "gemini-4-neon",
+     "usdPerMtok": 0.010874341,
+     "unmetered": false,
+     "promoUntil": null,
+     "confidence": "medium",
+     "dataDate": "2026-11-23~2026-11-25",
+     "source": "维护者本机 Antigravity 主端 + T3Code Antigravity ACP（同一 Google AI Ultra 20x 账号，与 Pro #248 及 Ultra 5x #263 分开）：2026-11-23 17:20:51 PT 起新周窗，五次面板读数 11-23 22:53 PT 剩 85%（15pp）/ 11-24 01:42 PT 剩 79%（21pp）/ 11-24 05:59 PT 剩 72%（28pp）/ 11-24 19:42 PT 剩 64%（36pp）/ 11-25 01:57 PT 剩 61%（累计 39pp，Claude/GPT 全程 100% 未动）；6,941 次纯 MODEL 调用（High 1,386 次 raw 281,459,338 / XHigh 5,555 次 raw 1,366,873,270；入 103,568,240 / 出 9,478,330 / 缓存读 1,535,286,038 / 缓存写 0，raw 1,648,332,608，命中 93.68%）；issue #258；local-samples-round4-2026-11-23.json；gemini-token-mix-round2-2026-11-27.json"
+    },
+    {
      "modelId": "gemini-4-argon",
-     "usdPerMtok": 0.15150757681865934,
+     "usdPerMtok": 0.09008558554052028,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "low",
      "dataDate": "2026-10-16",
-     "source": "20× the AI Pro quota (scaled from Google AI Pro: X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json)"
-    },
-    {
-     "modelId": "gemini-4-neon",
-     "usdPerMtok": 0.01865578352236118,
-     "unmetered": false,
-     "promoUntil": null,
-     "confidence": "low",
-     "dataDate": "2026-11-20",
-     "source": "20× the AI Pro quota (scaled from Google AI Pro: 维护者本机 Antigravity，新 Google AI Pro（与 Ultra 5x、已采用 Argon 行分开）：2026-11-20 7:51 AM PT 各表 100%，6:40 PM PT Gemini 周剩余 63%（37pp，刷新约 2026-11-27 7:40 AM PT）；Neon 277 次，7)"
+     "source": "20× the AI Pro allowance (official tier multiple); AI Pro: X @leo114119 推文截图（维护者提供）：第三方网关面板 Gemini 4 Argon·7天 已用 15.1%，网关统计 23 次调用（输入 109K／输出 75.1K 含推理 28K／缓存读 955K，命中率 90%）；gemini-argon-round1-2026-10-16.json；gemini-to"
     }
    ]
   },
@@ -4303,15 +4277,6 @@
      "confidence": "low",
      "dataDate": "2026-09-22~2026-09-27",
      "source": "由同套餐 claude-opus-5.5 315.38 亿 × 19.52924726171056"
-    },
-    {
-     "modelId": "claude-fable-5.2",
-     "usdPerMtok": 0.025575448000000004,
-     "unmetered": false,
-     "promoUntil": null,
-     "confidence": "low",
-     "dataDate": "2026-11-09",
-     "source": "10× the Claude Pro allowance (official tier multiple); Pro: 维护者本机 Claude Code：2026-11-09 19:56–20:19 PT，44 次 claude-fable-5-2（入 89 / 出 60,022 / 缓存读 9,410,355 / 1h 缓存写 282,950）；同一 5h 窗 15%→64%（+49pp）、同一周条 22%→29%（+7pp）；lo"
     }
    ]
   },
@@ -4343,12 +4308,12 @@
    "kind": "lab",
    "scenario": null,
    "group": "kimi_ultra_cn",
-   "fee": 209.91,
+   "fee": 209.64,
    "localPrice": "¥1399",
    "offers": [
     {
      "modelId": "kimi-k3",
-     "usdPerMtok": 0.05531225332854271,
+     "usdPerMtok": 0.05524110708301507,
      "unmetered": false,
      "promoUntil": null,
      "confidence": "medium",
