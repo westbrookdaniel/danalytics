@@ -18,6 +18,7 @@ const FAMILIES = {
   "claude-fable-5.1": "claude-fable-5-1",
   "claude-opus-5": "claude-opus-5",
   "claude-opus-4.8": "claude-opus-4-8",
+  "gpt-6.3-astra": "gpt-6-3-astra",
   "gpt-6.2-astra": "gpt-6-2-astra",
   "gpt-6.2-sol": "gpt-6-2-sol",
   "gpt-6-astra": "gpt-6-astra",

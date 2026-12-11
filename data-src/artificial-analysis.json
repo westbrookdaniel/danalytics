@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-08",
+ "fetchedAt": "2026-12-11",
  "source": "https://artificialanalysis.ai/models",
  "models": {
   "claude-opus-5.5": [
@@ -603,23 +603,23 @@
     "suffix": "Max",
     "intelligenceIndex": 36.5350486385192,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.41100741536816304,
+    "intelligenceIndexCostPerTask": 1.8651879055577645,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.10122962509004116
+      "weightedCostPerTask": 0.47963274399139083
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.0021157947873248735
+      "weightedCostPerTask": 0.004247929335667307
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.06518847460144606
+      "weightedCostPerTask": 0.29904753002136036
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.06907551058110635
+      "weightedCostPerTask": 0.31770634448780954
      },
      {
       "slug": "omniscience",
@@ -627,7 +627,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0026345128999999998
+      "weightedCostPerTask": 0.0095014529
      },
      {
       "slug": "hle-diamond",
@@ -639,7 +639,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.15505644822849596
+      "weightedCostPerTask": 0.7393448556417879
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -662,23 +662,23 @@
     "suffix": "Low",
     "intelligenceIndex": 18.6180055310996,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.043757686381988486,
+    "intelligenceIndexCostPerTask": 0.1247249552687473,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.007081220029710877
+      "weightedCostPerTask": 0.015668552698273736
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.0007640262783251859
+      "weightedCostPerTask": 0.0007808821853226649
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.01185604005507249
+      "weightedCostPerTask": 0.041153368797213714
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.005830262834728167
+      "weightedCostPerTask": 0.013855742930811493
      },
      {
       "slug": "omniscience",
@@ -686,7 +686,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0009639349
+      "weightedCostPerTask": 0.0042349028999999995
      },
      {
       "slug": "hle-diamond",
@@ -698,7 +698,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.01622331982223474
+      "weightedCostPerTask": 0.04799262329520867
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -721,23 +721,23 @@
     "suffix": "Medium",
     "intelligenceIndex": 24.6013254343023,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.0917645584066771,
+    "intelligenceIndexCostPerTask": 0.344345075933835,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.01995036329056403
+      "weightedCostPerTask": 0.08054559931779996
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.0009569938876194401
+      "weightedCostPerTask": 0.0010380557971881726
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.019378303790411753
+      "weightedCostPerTask": 0.07662492568722407
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.011431110492308329
+      "weightedCostPerTask": 0.03510273150388609
      },
      {
       "slug": "omniscience",
@@ -745,7 +745,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0010286149
+      "weightedCostPerTask": 0.0044155249
      },
      {
       "slug": "hle-diamond",
@@ -757,7 +757,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.03686796401815105
+      "weightedCostPerTask": 0.1444670307001142
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -780,23 +780,23 @@
     "suffix": "High",
     "intelligenceIndex": 29.9753255687531,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.15856031956679498,
+    "intelligenceIndexCostPerTask": 0.6613188775219064,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.033441552992887244
+      "weightedCostPerTask": 0.1488845039233876
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.0011343863941810403
+      "weightedCostPerTask": 0.0013187071946202749
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.03314793370029225
+      "weightedCostPerTask": 0.14394265970327255
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.02106743981800396
+      "weightedCostPerTask": 0.07863569517486602
      },
      {
       "slug": "omniscience",
@@ -804,7 +804,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0011284286500000001
+      "weightedCostPerTask": 0.00470020165
      },
      {
       "slug": "hle-diamond",
@@ -816,7 +816,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.0641357728203329
+      "weightedCostPerTask": 0.2793323046846624
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -839,23 +839,23 @@
     "suffix": "Xhigh",
     "intelligenceIndex": 34.5882708981578,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.24836110126596478,
+    "intelligenceIndexCostPerTask": 1.0923684967508454,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.054870775526496794
+      "weightedCostPerTask": 0.25621544447248196
      },
      {
       "slug": "automationbench-aa",
-      "weightedCostPerTask": 0.0013807614442098014
+      "weightedCostPerTask": 0.0018141304513942331
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.04602907380768243
+      "weightedCostPerTask": 0.20620183333605505
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.03845029401759926
+      "weightedCostPerTask": 0.16330651859294937
      },
      {
       "slug": "omniscience",
@@ -863,7 +863,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0013629455
+      "weightedCostPerTask": 0.0055205885000000005
      },
      {
       "slug": "hle-diamond",
@@ -875,7 +875,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.09780250259371981
+      "weightedCostPerTask": 0.45084523302170787
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -1640,6 +1640,303 @@
     }
    }
   ],
+  "gpt-6.3-astra": [
+   {
+    "slug": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra (Max)",
+    "suffix": "Max",
+    "intelligenceIndex": 64.0301395661311,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 6.130935592778814,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 2.163903985263933
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.06120706666975744
+     },
+     {
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.5302634579886165
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 1.167191656647837
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.030883590399999994
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.080331524
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.0583557064
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.1148806171554418
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 1.9239179882532267
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 24631.164887021427,
+     "answer": 20001.694104530703,
+     "output": 44632.85899155213
+    },
+    "frontierCode20": 0.483619949494949,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 8,
+     "output": 40,
+     "cacheHit": 0.4
+    }
+   },
+   {
+    "slug": "gpt-6-3-astra-low",
+    "name": "GPT-6.3 Astra (Low)",
+    "suffix": "Low",
+    "intelligenceIndex": 43.2449427404596,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 0.3853994194389304,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.06811630484659983
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.023952516610480642
+     },
+     {
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.05506071965262496
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.062098523672515324
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.00039702639999999995
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.069837964
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.0019677903999999998
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.008983844785316261
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 0.09498472907139331
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 191.09505359571932,
+     "answer": 2936.56691113696,
+     "output": 3127.6619647326793
+    },
+    "frontierCode20": 0.232504292929293,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 8,
+     "output": 40,
+     "cacheHit": 0.4
+    }
+   },
+   {
+    "slug": "gpt-6-3-astra-medium",
+    "name": "GPT-6.3 Astra (Medium)",
+    "suffix": "Medium",
+    "intelligenceIndex": 57.2415063948594,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 1.0135746106825076,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.22588927853835744
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.030010270581326513
+     },
+     {
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.12566018580549532
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.1779055391885331
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.0007379764
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.069913344
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.004444566400000001
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.019276305643737612
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 0.3597371441250577
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 1164.1183055287179,
+     "answer": 6774.952687749313,
+     "output": 7939.07099327803
+    },
+    "frontierCode20": 0.447755555555556,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 8,
+     "output": 40,
+     "cacheHit": 0.4
+    }
+   },
+   {
+    "slug": "gpt-6-3-astra-high",
+    "name": "GPT-6.3 Astra (High)",
+    "suffix": "High",
+    "intelligenceIndex": 61.0519718589323,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 1.9509681150025477,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.5871712668674507
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.03773866409355432
+     },
+     {
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.23898575844024125
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.3835069750980707
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.0024250903999999997
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.070339844
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.0114298304
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.03991655207746976
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 0.5794541336257608
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 3654.3907691143713,
+     "answer": 10337.835788464123,
+     "output": 13992.226557578495
+    },
+    "frontierCode20": 0.449530050505051,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 8,
+     "output": 40,
+     "cacheHit": 0.4
+    }
+   },
+   {
+    "slug": "gpt-6-3-astra-xhigh",
+    "name": "GPT-6.3 Astra (Xhigh)",
+    "suffix": "Xhigh",
+    "intelligenceIndex": 62.1655488842943,
+    "intelligenceIndexIsEstimated": false,
+    "intelligenceIndexCostPerTask": 2.737131988448035,
+    "intelligenceIndexEvalCosts": [
+     {
+      "slug": "aa-briefcase",
+      "weightedCostPerTask": 0.8814917548599386
+     },
+     {
+      "slug": "automationbench-aa",
+      "weightedCostPerTask": 0.04614306475374746
+     },
+     {
+      "slug": "terminalbench-4-1",
+      "weightedCostPerTask": 0.3096442854027204
+     },
+     {
+      "slug": "frontiercode-2-0",
+      "weightedCostPerTask": 0.5626930212711411
+     },
+     {
+      "slug": "omniscience",
+      "weightedCostPerTask": 0.006030202399999999
+     },
+     {
+      "slug": "gdp-pdf",
+      "weightedCostPerTask": 0.072418484
+     },
+     {
+      "slug": "hle-diamond",
+      "weightedCostPerTask": 0.022412898400000002
+     },
+     {
+      "slug": "critpt-v2-hard",
+      "weightedCostPerTask": 0.06145925783708192
+     },
+     {
+      "slug": "terminal-bench-science",
+      "weightedCostPerTask": 0.7748390195234058
+     }
+    ],
+    "intelligenceIndexOutputTokensPerTask": {
+     "reasoning": 7302.673709972982,
+     "answer": 12860.826418362762,
+     "output": 20163.50012833574
+    },
+    "frontierCode20": 0.446460858585859,
+    "frontierCode20Tokens": null,
+    "isOpenWeights": false,
+    "prices": {
+     "input": 8,
+     "output": 40,
+     "cacheHit": 0.4
+    }
+   }
+  ],
   "gpt-6.2-astra": [
    {
     "slug": "gpt-6-2-astra",
@@ -2241,11 +2538,11 @@
     "suffix": "Max",
     "intelligenceIndex": 56.8538559596797,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 6.244666943602518,
+    "intelligenceIndexCostPerTask": 7.0941968466716965,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 1.4253125872586803
+      "weightedCostPerTask": 1.4286467689558306
      },
      {
       "slug": "automationbench-aa",
@@ -2253,11 +2550,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.8498119471851334
+      "weightedCostPerTask": 0.9494789796015811
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.9808143266315885
+      "weightedCostPerTask": 1.021877229135807
      },
      {
       "slug": "omniscience",
@@ -2265,7 +2562,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.10379103499999999
+      "weightedCostPerTask": 0.151423675
      },
      {
       "slug": "hle-diamond",
@@ -2277,7 +2574,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 2.621434975642187
+      "weightedCostPerTask": 3.279268122093548
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2300,7 +2597,7 @@
     "suffix": "Low",
     "intelligenceIndex": 43.4864974743676,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 1.4237229635663595,
+    "intelligenceIndexCostPerTask": 1.535823112733084,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2312,7 +2609,7 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.22485580260976215
+      "weightedCostPerTask": 0.24209706617838722
      },
      {
       "slug": "frontiercode-2-0",
@@ -2324,7 +2621,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.08481593
+      "weightedCostPerTask": 0.13134092749999998
      },
      {
       "slug": "hle-diamond",
@@ -2336,7 +2633,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.6173442529730611
+      "weightedCostPerTask": 0.6656781410711604
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2359,7 +2656,7 @@
     "suffix": "Medium",
     "intelligenceIndex": 51.7063545379264,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 2.732438933013427,
+    "intelligenceIndexCostPerTask": 2.995046571854212,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2371,7 +2668,7 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.4430107637760555
+      "weightedCostPerTask": 0.4905458887660168
      },
      {
       "slug": "frontiercode-2-0",
@@ -2383,7 +2680,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.08599042999999999
+      "weightedCostPerTask": 0.132615215
      },
      {
       "slug": "hle-diamond",
@@ -2395,7 +2692,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.0799710273998309
+      "weightedCostPerTask": 1.2484187562506543
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2418,7 +2715,7 @@
     "suffix": "High",
     "intelligenceIndex": 54.900343373011,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 3.2385719685518306,
+    "intelligenceIndexCostPerTask": 3.4493193675757365,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2442,7 +2739,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.08974120499999999
+      "weightedCostPerTask": 0.13678391499999998
      },
      {
       "slug": "hle-diamond",
@@ -2454,7 +2751,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.2986335896091428
+      "weightedCostPerTask": 1.4623382786330485
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2477,7 +2774,7 @@
     "suffix": "Xhigh",
     "intelligenceIndex": 55.3562519074731,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 3.6589264906126227,
+    "intelligenceIndexCostPerTask": 3.9127718562014864,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2489,7 +2786,7 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.5855482520522051
+      "weightedCostPerTask": 0.6982087589167377
      },
      {
       "slug": "frontiercode-2-0",
@@ -2501,7 +2798,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.09563615499999999
+      "weightedCostPerTask": 0.143397215
      },
      {
       "slug": "hle-diamond",
@@ -2513,7 +2810,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.1867064403192904
+      "weightedCostPerTask": 1.2801302390436216
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2538,11 +2835,11 @@
     "suffix": "Max",
     "intelligenceIndex": 54.6592388643199,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 1.2720632679446995,
+    "intelligenceIndexCostPerTask": 1.458138214822144,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.3468904165964641
+      "weightedCostPerTask": 0.3720941946691957
      },
      {
       "slug": "automationbench-aa",
@@ -2550,11 +2847,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.18227634618325742
+      "weightedCostPerTask": 0.20723934661248777
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.16955699611735967
+      "weightedCostPerTask": 0.17945801657074562
      },
      {
       "slug": "omniscience",
@@ -2562,7 +2859,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.020993322
+      "weightedCostPerTask": 0.030580655
      },
      {
       "slug": "hle-diamond",
@@ -2574,7 +2871,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.5008400543843414
+      "weightedCostPerTask": 0.6172598693064382
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2597,7 +2894,7 @@
     "suffix": "Low",
     "intelligenceIndex": 34.8029244314559,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.16147357831822573,
+    "intelligenceIndexCostPerTask": 0.17311726456810117,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2609,7 +2906,7 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.03829418451399688
+      "weightedCostPerTask": 0.04083989026387236
      },
      {
       "slug": "frontiercode-2-0",
@@ -2621,7 +2918,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.016707012
+      "weightedCostPerTask": 0.025804992500000002
      },
      {
       "slug": "hle-diamond",
@@ -2656,7 +2953,7 @@
     "suffix": "Medium",
     "intelligenceIndex": 46.3468797067114,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.3593898648025732,
+    "intelligenceIndexCostPerTask": 0.380058297330621,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2668,11 +2965,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.06137554705459501
+      "weightedCostPerTask": 0.06757830691217996
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.06160126804404088
+      "weightedCostPerTask": 0.06173493125191179
      },
      {
       "slug": "omniscience",
@@ -2680,7 +2977,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.016873911999999998
+      "weightedCostPerTask": 0.025983092500000003
      },
      {
       "slug": "hle-diamond",
@@ -2692,7 +2989,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.13075009645774785
+      "weightedCostPerTask": 0.13597292542033979
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2715,7 +3012,7 @@
     "suffix": "High",
     "intelligenceIndex": 50.2786181431485,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.5909853515780825,
+    "intelligenceIndexCostPerTask": 0.6408015452555449,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2727,11 +3024,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.08281767981765116
+      "weightedCostPerTask": 0.0892998253115792
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.09448787379077449
+      "weightedCostPerTask": 0.09473617274499073
      },
      {
       "slug": "omniscience",
@@ -2739,7 +3036,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.017470072
+      "weightedCostPerTask": 0.026643700000000003
      },
      {
       "slug": "hle-diamond",
@@ -2751,7 +3048,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.24085924650043142
+      "weightedCostPerTask": 0.27477136772974947
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -2774,7 +3071,7 @@
     "suffix": "Xhigh",
     "intelligenceIndex": 52.407714202786,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.7639949356156494,
+    "intelligenceIndexCostPerTask": 0.8517274043686609,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -2786,11 +3083,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.10259491542428137
+      "weightedCostPerTask": 0.11289387706895969
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.10542294964469211
+      "weightedCostPerTask": 0.10598700519398115
      },
      {
       "slug": "omniscience",
@@ -2798,7 +3095,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.018402532
+      "weightedCostPerTask": 0.027692615
      },
      {
       "slug": "hle-diamond",
@@ -2810,7 +3107,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.3445472047855002
+      "weightedCostPerTask": 0.41212657334454444
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3191,11 +3488,11 @@
     "suffix": "Max",
     "intelligenceIndex": 27.8552004938153,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.15195575732105837,
+    "intelligenceIndexCostPerTask": 0.20377026395429326,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.025498811110892392
+      "weightedCostPerTask": 0.02917613156255288
      },
      {
       "slug": "automationbench-aa",
@@ -3203,11 +3500,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.023621085607736896
+      "weightedCostPerTask": 0.030819431123820195
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.02638850608249693
+      "weightedCostPerTask": 0.03361948158009738
      },
      {
       "slug": "omniscience",
@@ -3215,7 +3512,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0014273532
+      "weightedCostPerTask": 0.0019429063500000002
      },
      {
       "slug": "hle-diamond",
@@ -3227,7 +3524,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.06811262911009038
+      "weightedCostPerTask": 0.10130494112798104
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3250,7 +3547,7 @@
     "suffix": "Low",
     "intelligenceIndex": 9.66610812336462,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.005115255188520391,
+    "intelligenceIndexCostPerTask": 0.005570110588520392,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -3274,7 +3571,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0008301025500000002
+      "weightedCostPerTask": 0.00128495795
      },
      {
       "slug": "hle-diamond",
@@ -3309,7 +3606,7 @@
     "suffix": "Medium",
     "intelligenceIndex": 18.4542156192416,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.042201836106537785,
+    "intelligenceIndexCostPerTask": 0.04587822293141405,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -3321,11 +3618,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.007156543103673528
+      "weightedCostPerTask": 0.007815320127365504
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.007922169634583203
+      "weightedCostPerTask": 0.008447388250011614
      },
      {
       "slug": "omniscience",
@@ -3333,7 +3630,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.00087157735
+      "weightedCostPerTask": 0.0013318171250000003
      },
      {
       "slug": "hle-diamond",
@@ -3345,7 +3642,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.01967938247566301
+      "weightedCostPerTask": 0.021711533886418884
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3368,7 +3665,7 @@
     "suffix": "High",
     "intelligenceIndex": 21.4795221369633,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.07294776473194697,
+    "intelligenceIndexCostPerTask": 0.08449759856565832,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -3380,11 +3677,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.012040055149702272
+      "weightedCostPerTask": 0.013238173668247312
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.012665662323523019
+      "weightedCostPerTask": 0.013750322090555687
      },
      {
       "slug": "omniscience",
@@ -3392,7 +3689,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.0009412583000000001
+      "weightedCostPerTask": 0.0014095707000000002
      },
      {
       "slug": "hle-diamond",
@@ -3404,7 +3701,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.03551957401319205
+      "weightedCostPerTask": 0.04431831716132567
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3427,7 +3724,7 @@
     "suffix": "Xhigh",
     "intelligenceIndex": 23.4508728089378,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.10409320921120957,
+    "intelligenceIndexCostPerTask": 0.13504468508470946,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -3439,11 +3736,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.019817831002525446
+      "weightedCostPerTask": 0.025119256756685103
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.016547958172876052
+      "weightedCostPerTask": 0.01940090497327852
      },
      {
       "slug": "omniscience",
@@ -3451,7 +3748,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.00103318085
+      "weightedCostPerTask": 0.001509635875
      },
      {
       "slug": "hle-diamond",
@@ -3463,7 +3760,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.051114618155300946
+      "weightedCostPerTask": 0.07343526644923871
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3486,7 +3783,7 @@
     "suffix": "Non-reasoning",
     "intelligenceIndex": 9.44244373619813,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 0.07141741932294249,
+    "intelligenceIndexCostPerTask": 0.09846358381071099,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
@@ -3498,11 +3795,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.00446207812657598
+      "weightedCostPerTask": 0.0045785469101607594
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.01941684338723207
+      "weightedCostPerTask": 0.021542383278172064
      },
      {
       "slug": "omniscience",
@@ -3510,7 +3807,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.00082573735
+      "weightedCostPerTask": 0.0012798592500000002
      },
      {
       "slug": "hle-diamond",
@@ -3522,7 +3819,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 0.04274768396014624
+      "weightedCostPerTask": 0.06709771787338997
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -3547,11 +3844,11 @@
     "suffix": "Max",
     "intelligenceIndex": 44.1049959799214,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 2.465800491412395,
+    "intelligenceIndexCostPerTask": 3.278179502270123,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.3936467552519975
+      "weightedCostPerTask": 0.3991990228878266
      },
      {
       "slug": "automationbench-aa",
@@ -3559,11 +3856,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.4003379341944657
+      "weightedCostPerTask": 0.5481824395807766
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.3508852203701542
+      "weightedCostPerTask": 0.39165188736111206
      },
      {
       "slug": "omniscience",
@@ -3571,7 +3868,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.021268547
+      "weightedCostPerTask": 0.0308635775
      },
      {
       "slug": "hle-diamond",
@@ -3583,7 +3880,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.2213566100170596
+      "weightedCostPerTask": 1.82997715036169
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4675,11 +4972,11 @@
     "suffix": "Xhigh",
     "intelligenceIndex": 35.3663261006589,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 7.771539401587139,
+    "intelligenceIndexCostPerTask": 12.425368954933209,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 1.2038345093697247
+      "weightedCostPerTask": 1.915668769328973
      },
      {
       "slug": "automationbench-aa",
@@ -4687,11 +4984,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 1.2426062537369733
+      "weightedCostPerTask": 2.0442272140026234
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 2.0752411461499807
+      "weightedCostPerTask": 3.0498932337850864
      },
      {
       "slug": "omniscience",
@@ -4699,7 +4996,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.016217178000000002
+      "weightedCostPerTask": 0.022187423000000005
      },
      {
       "slug": "hle-diamond",
@@ -4711,7 +5008,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 2.924998634053262
+      "weightedCostPerTask": 5.084750634539328
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4734,11 +5031,11 @@
     "suffix": "Low",
     "intelligenceIndex": 31.132077602567,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 2.9222013011913153,
+    "intelligenceIndexCostPerTask": 3.718763707889427,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.31447331498599496
+      "weightedCostPerTask": 0.31984998566118444
      },
      {
       "slug": "automationbench-aa",
@@ -4746,11 +5043,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.503333421638879
+      "weightedCostPerTask": 0.6432410169714887
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 0.6488077989151179
+      "weightedCostPerTask": 0.7059753199023328
      },
      {
       "slug": "omniscience",
@@ -4758,7 +5055,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.012486773000000001
+      "weightedCostPerTask": 0.018003957
      },
      {
       "slug": "hle-diamond",
@@ -4770,7 +5067,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 1.3319236189091042
+      "weightedCostPerTask": 1.9205170546122021
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {
@@ -4793,11 +5090,11 @@
     "suffix": "High",
     "intelligenceIndex": 35.1761675080915,
     "intelligenceIndexIsEstimated": false,
-    "intelligenceIndexCostPerTask": 6.18359556537658,
+    "intelligenceIndexCostPerTask": 9.39099011015918,
     "intelligenceIndexEvalCosts": [
      {
       "slug": "aa-briefcase",
-      "weightedCostPerTask": 0.9577368976526273
+      "weightedCostPerTask": 1.460057920193861
      },
      {
       "slug": "automationbench-aa",
@@ -4805,11 +5102,11 @@
      },
      {
       "slug": "terminalbench-4-1",
-      "weightedCostPerTask": 0.7625757578218971
+      "weightedCostPerTask": 1.13559394901366
      },
      {
       "slug": "frontiercode-2-0",
-      "weightedCostPerTask": 1.6587339156069993
+      "weightedCostPerTask": 2.2746894270800286
      },
      {
       "slug": "omniscience",
@@ -4817,7 +5114,7 @@
      },
      {
       "slug": "gdp-pdf",
-      "weightedCostPerTask": 0.015108007
+      "weightedCostPerTask": 0.021029145
      },
      {
       "slug": "hle-diamond",
@@ -4829,7 +5126,7 @@
      },
      {
       "slug": "terminal-bench-science",
-      "weightedCostPerTask": 2.5274013889011218
+      "weightedCostPerTask": 4.237580070477697
      }
     ],
     "intelligenceIndexOutputTokensPerTask": {

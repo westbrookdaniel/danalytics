@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-11",
  "items": [
   {
    "id": "1968163721034994139",
@@ -1260,6 +1260,33 @@
    "status": "completed",
    "scope": "all",
    "evidenceUrl": "/evidence/23bb7efe-9582-48d7-972a-0cf138284fd9/"
+  },
+  {
+   "id": "2131473806346813510",
+   "date": "2026-12-11",
+   "announcedAt": "2026-12-11T19:38:50.000Z",
+   "eventKind": "policy_change",
+   "status": "recorded",
+   "scope": "all",
+   "evidenceUrl": "/evidence/441e98a7-a16b-44a1-be2c-b561c07c3b1c/"
+  },
+  {
+   "id": "2131494304573215049",
+   "date": "2026-12-11",
+   "announcedAt": "2026-12-11T21:00:18.000Z",
+   "eventKind": "scheduled",
+   "status": "active",
+   "scope": "all",
+   "evidenceUrl": "/evidence/a63de44e-c015-4d99-9384-72760aef43f3/"
+  },
+  {
+   "id": "2131498097675243777",
+   "date": "2026-12-11",
+   "announcedAt": "2026-12-11T21:15:22.000Z",
+   "eventKind": "policy_change",
+   "status": "recorded",
+   "scope": "all",
+   "evidenceUrl": "/evidence/b82317e4-11b5-4d38-926b-560d2f2dc883/"
   }
  ]
 }

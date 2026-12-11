@@ -50,8 +50,10 @@ const MODELS = {
   "Claude Fable 5.1": { pricingId: "claude-fable-5.1", lab: "Anthropic", short: "Fable 5.1", superseded: true },
   "Claude Opus 5": { pricingId: "claude-opus-5", lab: "Anthropic", short: "Opus 5", superseded: true },
   "Claude Opus 4.8": { pricingId: "claude-opus-4.8", lab: "Anthropic", short: "Opus 4.8", superseded: true },
+  // Released 2026-12-11. No measured plan allowance yet; ChatGPT allowances are estimated from Codex credit rates below.
+  "GPT-6.3 Astra": { pricingId: "gpt-6.3-astra", lab: "OpenAI", short: "GPT-6.3 Astra" },
   // Released 2026-11-17. No measured plan allowance yet; ChatGPT allowances are estimated from Codex credit rates below.
-  "GPT-6.2 Astra": { pricingId: "gpt-6.2-astra", lab: "OpenAI", short: "GPT-6.2 Astra" },
+  "GPT-6.2 Astra": { pricingId: "gpt-6.2-astra", lab: "OpenAI", short: "GPT-6.2 Astra", superseded: true },
   "GPT-6.2 Sol": { pricingId: "gpt-6.2-sol", lab: "OpenAI", short: "GPT-6.2 Sol" },
   "GPT-6 Astra": { pricingId: "gpt-6-astra", lab: "OpenAI", short: "GPT-6 Astra", superseded: true },
   "GPT-6.1 Sol": { pricingId: "gpt-6.1-sol", lab: "OpenAI", short: "GPT-6.1 Sol", superseded: true },
@@ -443,12 +445,13 @@ function derivePlan(fromId, { id, name, fee, scale, note, provider, confidence =
 plans.get("chatgpt_pro_10x").name = "ChatGPT Pro 100";
 plans.get("chatgpt_pro_20x").name = "ChatGPT Pro 200";
 
-// OpenAI models with no measured allowance on ChatGPT Plus (GPT-6.1 Terra and the GPT-6.2 family so far) are estimated from Codex's
+// OpenAI models with no measured allowance on ChatGPT Plus (GPT-6.1 Terra, the GPT-6.2 family and GPT-6.3 Astra so far) are estimated from Codex's
 // published credit rates. Every model draws on one credit budget per plan, so a model's tokens per month scale with
 // the inverse of its credits per token. Take the best-rated measured Plus offer whose model has a rate (ties go to the
 // closest rate, so the extrapolation is smallest: GPT-6.1 Sol for Terra) and scale by the two models' credits per Mtok
 // on the standard mix. Credits per Mtok (input / cached input / output) from learn.chatgpt.com/docs/pricing.
 const CODEX_CREDITS = {
+  "gpt-6.3-astra": { input: 200, cached: 10, output: 1000 },
   "gpt-6.2-astra": { input: 200, cached: 10, output: 1000 },
   "gpt-6.2-sol": { input: 50, cached: 2.5, output: 250 },
   "gpt-6-astra": { input: 250, cached: 25, output: 1250 },
